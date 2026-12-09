@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T16:56:15+00:00",
- "new_this_run": 208,
+ "generated_at": "2026-12-09T02:48:01+00:00",
+ "new_this_run": 113,
  "title": "КТТ Rail-News",
  "topics": [
   "Средний коридор и ТМТМ",
@@ -24,19 +24,556 @@
  "repo": "zhanatbekturov7-source/rail-news",
  "items": [
   {
-   "title": "Новый глава КТЖ проверил железнодорожную инфраструктуру",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2Z1dTNobC1OWU5oVkxPaHpLalRBNFZLRl9vSG42aktlaHFzUWx6U3ZaLW1HVDA3ZXNnN1gxbEQ2Vk1zTTN2TDdCRXBuT245RmN6U1F0NkoyV1FNRVduT1hpYjdiS2VnUjd0ZUJmTmRBVjJrNWRkbVc2RTE2dW5HUGtEYms4R25nMVU4bmJULU16bHI0UVY3ZkEwc9IBoAFBVV95cUxOaVdQWGlCcldwaXpLR0c5aWxRWXZsNFFldHhFTWZPdjNyV2hfMGZYSU80Nnd1WnYzN2RYSWxvZ0dtN011VUtESUdfQl9oNGJQMVFNVFZWYkJmQWRJOWdnUG9FYXEtWkdWRUhmdm02VGkzT0pEbjZPZGRWTVU2M2ZQeWIxaTV5ZHZ4M3VxNzduUkhaczcxR2dLa2FaQjJ5cElH?oc=5",
-   "source": "24.kz",
-   "published": "2026-12-08T16:17:10+00:00",
+   "title": "Flax Prices Rise for Kazakhstan Organic FOB, 9 Dec 2026: EUR 1.6/kg FOB",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORXBhaW9KalVOSW5CTW1NS2tqbVAwdFZROHd5bmFFeUducGNaekd4YWZYbnJRbms2SU1COHd5aXU5UnRPWFA5cWpuRzl2elJ4MmhUWmp5bG1QazNsWWlQMXlyN0otSVQ2ZG5ETWJYT29pWS0taERDU2FOUUhnV3BNY21DWGVIQUxNeWxvNGlCV1RWbHlad2xMeDBab0hLaGNP?oc=5",
+   "source": "CMB News",
+   "published": "2026-12-09T02:00:07+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Транзит Китай — Европа"
+   ],
+   "id": "12373da1e1b7a29c",
+   "categories": [
+    "Транзит Китай — Европа"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "China and Mongolia Lay Final Rails on Second Cross-Border Railway, Set for 2027 Launch",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFNCY2Z3OE1PRm1qR2NMZ1pjYmoxRmxscHhhU0ZEWmtEbHM5ODRtYWpWaF9KSDV2RE5DMkZpQzVzQXY4TXRMdU0ydjh4Z0pGYkNmT1hKa2pBQzVUNGhONEd1NjhjNG5hRkJQYlRMOWcwV29URkNZaWkzckUzWS03WDF5Z2R6d1MxT0V2anF0NA?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-09T01:16:00+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "20215be8b032a843",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Китай"
+   ]
+  },
+  {
+   "title": "Track laid for 2nd China-Mongolia rail",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2d5LUV5c00zT1hVbWdFcFRFeFhOVXczamNmSGlTNnBfTFRXMFQxaU1RczVBUGt4UjgwazNFbUE1X2hYUmVOMk1LVkt1YUxHR3lQSGc5Ui0tME1FUVEtN1lsTmJKNDhaMUJSNEJFZDFTWk5HTHJUWGl6X2J2UmZHdkZn?oc=5",
+   "source": "China Daily Global Edition",
+   "published": "2026-12-09T01:03:46+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Транзит Китай — Европа"
+   ],
+   "id": "4f428a93f2834bc7",
+   "categories": [
+    "Транзит Китай — Европа"
+   ],
+   "regions": [
+    "Китай"
+   ]
+  },
+  {
+   "title": "Вьетнамские компании ищут возможности для расширения на рынок Центральной Азии.",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDA3YVhqZmVBMExzMUc5aENjM3Qyd3dQWnVFaU1jdzlUMUotcF9wOUsyTS1LV19VQmhOemxsbVZMY3Jma2FzOVRYRDlwMmtXZGJtUGd2U3ctbGRHd19sS1FxZEtRdzFoME1fWkhGTmZFQ3FMU1lOQlFtcHpMdWppSjlJTVhEdWk5?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-09T00:45:47+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Логистика и терминалы"
+   ],
+   "id": "d896ac622f043b8f",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": [
+    "Центральная Азия"
+   ]
+  },
+  {
+   "title": "Председатель Национального собрания Чан Тхань Ман посетил посольство и вьетнамских эмигрантов в Казахстане.",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkdYWi1fTFZ0S1dkNVBxSXBZbzVwdVNVUWwxOWtvcXRoQWJxLVU0eXdDcWlXUjhsWU9GbGlOdmZpOEJDUHdIbEUzSkxXc2dfeEV4XzhpUU1oQUNLTUNVNGtIai1GTUQ2VDN0QjR6V21IRjN4dXlWakNZeldzZUZ2YXZuOV9XSjJ5RG5KTmQySDFuWFVpUzY0Sl9WM2Y1TEgyMTVUZTZZUFFpdlU4NGc?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-09T00:43:45+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Инфраструктура и стройка"
+   ],
+   "id": "850ef2b40d0ee8cc",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "Why Trump Pulling Azerbaijan Toward Washington Hurts Putin Far More Than You Think",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUzlOellYaklLWHJIUWVvUWlOaWl5ajlERnJrLU94UXFIUVRyRU45RzJweTdkS0UxVGNlZ2JRUm9qaGY0eVV3MC1DRklYcXVvbVZ5eFg2ZjQ3dkpCQTBTMUppU04zN09vWi1aZGpsNGJJNTBLcWJoYW9KYUlIOFNuMVB3emJHTzdxMmlVV3JRQWpPOGs?oc=5",
+   "source": "ИФЗ РАН",
+   "published": "2026-12-09T00:22:54+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Средний коридор и ТМТМ"
+   ],
+   "id": "1bbc43f65bee2c07",
+   "categories": [
+    "Средний коридор и ТМТМ"
+   ],
+   "regions": [
+    "Каспий и Закавказье"
+   ]
+  },
+  {
+   "title": "Hellenic Train and DAMCO take over Thriasio freight hub under 30-year concession",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMVhlaFVPOFBtZzhUM0RfOE9ZLXloTF9wUmJlSTd4WFBCdWMyaXlORS1QYnRzOGJsVTROVEJKWmFqdUdkMXlKS3ZHNlhIWlIwdDFrLXhBb3FiUlNoSjl6ZzUzQWN4S0VuN3p3dmw5WEhlcUt5LS1teUhNY2JXNldJdUUwWThTNlZRQ09iOHB2TDN2ckZqd0dEZFhJYU9QQ0V4RU9LbWFuOE96UFNLLW80d2tCbjhVTTNyRmwtUlRES0Q?oc=5",
+   "source": "RAILMARKET.com",
+   "published": "2026-12-08T23:22:46+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Транзит Китай — Европа"
+   ],
+   "id": "87471543147529dd",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Грузы уходят, рельсы пустеют: РЖД столкнется с последствиями перемен, которые уже не повернуть",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZSkV5bEkxVm9ScTl6V0Q0X0tub2lUaVhkTHhwLV9LdnRRZlpMbUxmT2ZoeWdmSjB3bVVwVmQ3YzVCaXUzdkhfZmNtNWt3VmtEMDExZlFtS0YxM1JkbXVZcF9ibHVPLXPSAWxBVV95cUxONmU0ZndsN21oUi1nbURXU0ptaDUwd2ZnXzlLNDFPNkY5YVdYNDBuTllrQ2JFVWE0N1hHUzBmdmxOeEZ3bWRlS0ZDNEV4d3R2YnhJSUUtSVQ3T3hWel9hbTN2U2tZWmVsT3Q2c2g?oc=5",
+   "source": "NewsInfo.Ru",
+   "published": "2026-12-08T23:17:39+00:00",
    "summary": "",
    "lang": "ru",
    "via": "Google News",
    "q_topics": [
     "Грузовые перевозки"
    ],
-   "id": "2dc33cbe573ab05d",
+   "id": "194fa67e6363a372",
    "categories": [
     "Грузовые перевозки"
+   ],
+   "regions": [
+    "Россия"
+   ]
+  },
+  {
+   "title": "КТЖ запретила экспортные грузы через порт Курык до 25 декабря — Тазабек CA",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1na3VYclBLZHNMNC1senhmM2xrbUN6YWVFOUYxdWdwOEF5c2twdkVRZW5Nb3kzX0RFTkstdzBsVzZUZ053R2NhWTVRSUVMQQ?oc=5",
+   "source": "Tazabek.KG",
+   "published": "2026-12-08T22:58:23+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Транзит Китай — Европа"
+   ],
+   "id": "1c25b21dd5e02cbf",
+   "categories": [
+    "Порты и Каспий"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "Chinese tungsten mine in Kazakhstan grapples with toxic waste challenge",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUpyYmpvR0YtTGdzVjJqQlRJRnp1THdIZkh2bk1tS2dieXZHTHBZVWdRVk8tUXZwc1RxMUM0YUpqRW1XamVUZE14em5mQ3pkZWRQU1BlNmZTZnNSZWluaGxpQ2l1WGNoSTNYak5kMl9jRzBWQ2djVlppNGNINlNHNndWYjIwVUlhTmNRT0ZxUU4yX01GOFRrTE13?oc=5",
+   "source": "Eurasianet",
+   "published": "2026-12-08T21:23:14+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Транзит Китай — Европа"
+   ],
+   "id": "4e447a39cce92560",
+   "categories": [
+    "Транзит Китай — Европа"
+   ],
+   "regions": [
+    "Китай",
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "Глобальные конфликты увеличили значимость «Среднего коридора»",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0lBUVg0dk1VUlVTV3c4aHZ3VE1nckJrbTB5NDhmN1JIV3cyM3ZuZDJsc01Zdy14NXJSbGYwX0c3Ym1aT1p2dGY0eXYxU0w0S1pOR0dKV3phRzNHWXo5aHRzWUtOUnlyNkhZQ0xYbDZJR0Exekt4TGQ2VTFOQjd3RTRzNGo0aGVOZmJsRFRWNGp2TEFD?oc=5",
+   "source": "Ведомости",
+   "published": "2026-12-08T21:21:11+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Средний коридор и ТМТМ"
+   ],
+   "id": "bb873e733394b341",
+   "categories": [
+    "Средний коридор и ТМТМ"
+   ],
+   "regions": []
+  },
+  {
+   "title": "На АЗС возвращаются лимиты. Когда стабилизируется топливный рынок — в обзоре «РГ»",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2RpZlZ5aFQ3VmhvNmxmR2hkd29PYi0tTFhBOHlUeVRPQkQ4ZkhoN25nWW01dHMxVm9ReGxyTHgtWVljSkNNWmYtVHJUaC1xdl9rUmo5aTRzb1BrSGhlVFhGc1VhQjJVY3FRMTVFeVQ2djU1a3Yyc0hUd3NvZnZSM184d3lzekV3Z3g3N3c2ejNNdS1wZkdCb0ppTjNlQzEzeUdrbzBGSEVoaC1MbHFvTHZYWQ?oc=5",
+   "source": "Волгодонская Правда",
+   "published": "2026-12-08T21:03:00+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "fe6beb0cfbb61673",
+   "categories": [
+    "Тарифы и регулирование"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Arrests and firings at top Kazakh state firms: A 2026 chronology",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOajg5NnB0SW10Ukh2UlFvaklUN0NYRUtGQUFNdi1sOUVSQTNjdWRjSExXUkZabDBGeHUyX1NvaFM0bGhMZGxSalQ5SDN1NUItc1N2SC0tY0Qzb2o1azZDVHRtRENRUEZmVjU4OS10dXl1RDFXZk1MSXNqNlgyMHB2NHBOTHI1YmRvTUpXQ3VtT21FVmdkNGVaUjg3b2FFZzIzN2pMb2tlUHU3Rm1UcnVfU3BR?oc=5",
+   "source": "Kursiv Media",
+   "published": "2026-12-08T20:08:15+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "b41c5c165f256796",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "IPO КТЖ отложили — Fitch",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zRDNTRC1WWjVHbGxYMG9nNDJINWw1bnljSXduSE1HdURweU4zRnQwUWVQV29iZTRRSlR6STVWbXdac0FJVTNEZjFpbi1nRWpUWlZHaFpkeVU?oc=5",
+   "source": "The Tenge",
+   "published": "2026-12-08T20:01:21+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "74aceea14c389a72",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "В Татарстане установлены предельные индексы роста платы за ЖКУ",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLTlZcU1yRHV2RXdwcERsNFBwTm9iQU80dzF2R0FCdHpudTQ0Ql93bG81dm1RVTl4RVhqWWNSdVh0Zm9sWmt3M0o0Z2N5V084ZWV3Vkx0cC1ibkp6OGVmdk00amJJUnJrQmJSNklOSlVhdmlWcVBQU0g3dENOaHpXQVYxcjJub1BIeWVSXzdIa1ZrdmkzYXRZU29WRUJOWmdLbHNmZGFR?oc=5",
+   "source": "https://zur-kazan.ru/",
+   "published": "2026-12-08T19:31:20+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "3a656a7c19229bbf",
+   "categories": [
+    "Тарифы и регулирование"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Тарифы ЖКХ могут вновь вырасти из-за утвержденной инвестнадбавки",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaVpNRkp3M0ltekd0djAzWEpvYW1TcVdEbHRkRzdBMnJaaDRSY0VtY3ZTNTVRUEtEVnBMcmJ1OU1rUm8tVU9TZ18wYlFXX3VfTWtpeEllTUV6MkNQbWFXZ3FEXzVUaE52RzJqZlU2bHpHcUt5V2VnZ0FNdHZKX0tWNkZQRkNxUlBob25weERJVVlYaUlIQ2tnWDNfNE5nN2VZV3MydmJDVQ?oc=5",
+   "source": "prospect.com.ru",
+   "published": "2026-12-08T19:31:10+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "49f6fc480757f798",
+   "categories": [
+    "Тарифы и регулирование",
+    "Инфраструктура и стройка"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Conference in Chișinău explores Kazakhstan’s development priorities and prospects for cooperation with Moldova",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jR3VLdndJUTRRa1p4UHdiaTdOdXhPX3A2Nk81SG40VkZGMGxtY1piZ1JNbTN6bjltR3J3TVRhRFNrRW9zSUVQTWkyQm9QN2p2MnBhWlA3TEVBdEwzUzNoR3lmelh3TUNoTWl4LVFfQWlnM1dQTmYxOXp3?oc=5",
+   "source": "GOV.KZ",
+   "published": "2026-12-08T19:28:43+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "c0912fc12e67820e",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "Аресты в «Самрук-Казыне» и КТЖ признали фактором риска для инвесторов Казахстана",
+   "url": "https://kz.kursiv.media/2026-12-09/tsse-aresty-v-samruk-kazyne-i-ktzh-priznali-faktorom-riska-dlya-investorov-kazahstana/?utm_source=rss&utm_medium=rss&utm_campaign=tsse-aresty-v-samruk-kazyne-i-ktzh-priznali-faktorom-riska-dlya-investorov-kazahstana",
+   "source": "Kursiv",
+   "published": "2026-12-08T19:23:19+00:00",
+   "summary": "Министерство финансов Казахстана включило информацию о коррупционном расследовании в отношении бывших руководителей фонда «Самрук-Казына» и «Қазақстан темір жолы» (КТЖ) в перечень рисков для покупателей государственных еврооблигаций. Ведомство не исключает новых обвинений, кадровых перестановок и задержек…",
+   "lang": "ru",
+   "via": "Kursiv",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "also": [
+    "Kursiv Media"
+   ],
+   "id": "fb4328c33174ec91",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "В Кишинёве обсудили ключевые направления развития Казахстана и перспективы казахстанско-молдавского сотрудничества",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PZFNCUC1ILTNhYU51WHB3TjZyNjZrQ0hzY1hJdklVRDdJcVViMXY2RXgyMFNIMW9Lc0VOa3BoWGhYUGxUY29yS2JVVWNnZjZaZ2xweFVZSk9VR2ZkUjVNTHZJc0RxR1lLNmprS1FYdkNFWlBDNF9sYkpR?oc=5",
+   "source": "GOV.KZ",
+   "published": "2026-12-08T19:05:10+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Логистика и терминалы"
+   ],
+   "id": "28ab93277554e814",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "Russia, Kazakhstan and Uzbekistan: where Kyrgyz enterprises ship their products",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGp2cFNlN2s1dkh5cHktaE1nUFJ6WDRYUWFXZ09uTkpMbHlWdHZfWFF4ZVRnTEFYMkh0ck1aMnc0c0R6QWVxb09pVGloWTYzT19ZbUNDdmliaFZRRHB1S2FpMzFnRGk2Q2p4M296LXI2dkZOR2tjQ3czRlVWb0dpUTMyR1BVanVselZ1Q0FR?oc=5",
+   "source": "Economist.kg",
+   "published": "2026-12-08T18:53:24+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "a237b84223ae0783",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Казахстан",
+    "Центральная Азия",
+    "Россия"
+   ]
+  },
+  {
+   "title": "БМЗ активно развивает сотрудничество со странами Средней Азии",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMHNtWHpvd25LVFN1TEdQZVlNbVR6RjZMWEV1MU50NmJaSFpWOHpGdFp0eEFscHRUaWhqZHJVc2huak92X3F1RWNPU1VxVFFxb19OaXAxbk1CemNKd1ZxZnNhdE1WRnFqRzFLUF9kNWpDcVNmZFU2Vk1TcVFHYllIM2h4SWVVamVrcy1xZ1pFaTBLa29qMWF5SzBBSG9IMmdyV1JZSW9GUmZzc3MtVzFIdXExUTJYZw?oc=5",
+   "source": "Новости Беларуси | БелТА",
+   "published": "2026-12-08T18:51:51+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Логистика и терминалы"
+   ],
+   "id": "5ccdd65474d398cb",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": []
+  },
+  {
+   "title": "IPO нацкомпании Қазақстан темiр жолы переносится",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXdZRk1RN1RSblVTemllZWRTT2hvX0hXaUh0U1FoVDktSDQ4dGZrd2duMERId0pZU0NPRFQ2emR2T0JIM1kzUVRqNThzN2pjcXA1akRid2dqQS1jaDRoYW9falBSS2hVLWtPRXAyb0hXS0pBNWRGYWI0NUVCc056cmxuT1NGcWhUOFh1dnRoQmc0TzdRamc?oc=5",
+   "source": "Kapital.kz",
+   "published": "2026-12-08T18:27:36+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "e9fe248f3015552d",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": []
+  },
+  {
+   "title": "IPO КТЖ отложили: нацперевозчик Казахстана должен $8,3 млрд",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhQ2hQcHI1MHJiZnhCenlROUFYUmd6TkZtbmxEa1d2R25OSzg3UmpTWWxlNERkX21SSFpTbjB2eDVJcGdhV0NXMG8wQWpFZTU3d2hOd1NYM21rVWllUkduUQ?oc=5",
+   "source": "BeInCrypto",
+   "published": "2026-12-08T18:20:00+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "54d3849d30e56688",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "Экс-министр финансов РФ дал путинской экономике 2 года до возврата в 90-е",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQclZMWnFCUlZmYjFHMDBVREVDTHRpMGhvTXBWaFpFejdscUJRM2Ntb3VGdHhUZXJYa2dRYjE2SHR5R29NQXdXM2dLS3ZDS3B4Vy00VmJTZHh5akhJWDlRdWJYWWlCTXVuR2RWM2RGTFRac1ZFbDU2dUs3bEJhT3pMNndRbGdzMU9udEFiRWdoS1dpZ3JJNWRRMU5TeWk5R1dnRWI4QXJkNzhtZ9IBtgFBVV95cUxPZ2RkMV9iaTV1SS1HN1pvcFBFa04yLWV0dWpqVnJXa0ZhZGd1TEIyWXJQeEJWN1p6T0Z0UjRtVS1ES2twdzhxMHRUMnRHWTczaVp3NEJ4djVWU0hKX0NPYzl6eGNxN2tfRkJaam9QYjZDS1lYMXVEZ3U5YS1qMHViRzVCblVjTXMtUWN6VlRJSTNmLVlWODlUSWR6OE5ZeS0zZ05BdFVRQ2Vrem5mbVJObjRaOHlpQQ?oc=5",
+   "source": "Dengi.ua",
+   "published": "2026-12-08T18:20:00+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "24beb7f7131a3b00",
+   "categories": [
+    "Тарифы и регулирование"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Мосбиржа упала к 2240 пунктам, инвесторы ждут от ФРС повышения ставки. Обзор финансового рынка от 8 декабря",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9YN1g5eVN4Y3hCOGVQWndFVlJJdGhSV2trLWxpZEpLMnNtSUZXd1hscG5HUGo2VFJRSndFclJNV0NBVnY20gFKQVVfeXFMUGpIc3VFSk1nUVdHOFZCZlJuV0gtR2pNUXp3MUxGcDQxN0lfUXNNMTdoU1pBc2hOOGdFN2Rrc3RndVViOU8weEJFY1E?oc=5",
+   "source": "BFM.ru",
+   "published": "2026-12-08T17:53:52+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "5ca29cfbff85f190",
+   "categories": [
+    "Тарифы и регулирование",
+    "Инфраструктура и стройка"
+   ],
+   "regions": []
+  },
+  {
+   "title": "«Народная стройка» на 6,5 трлн тенге: что построят в Казахстане, и кто будет контролировать расходы",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGxvM05VN1d3S3ZKT3dOTUFvVEhWanpldHVuLWRuazFva2w1d2k5X1ZsUWx4TjNmb1dVZGRtN2lKVzRUamhwdDItcFI2YVNLWmdXRWVONDZzTjVKblpPeXR2OWF3ODdfanI3TElzMVROT0ZWOVd6Nll5OWRGSXBieXNuYi1IVTVlbERVWWsxS1pQdUNSSUJ6bVRLOVNuLW56TGZGMUw3RFIxeFlkSk1MdEN3TE9YeXM4eXpFb1Y2Rkw?oc=5",
+   "source": "4Vlastinfo",
+   "published": "2026-12-08T17:08:29+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Логистика и терминалы"
+   ],
+   "id": "d794750870d23f8b",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "В Жетісу обсудили развитие сельского бизнеса и инфраструктуры Кербулакского района",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Kd2pXdWhiT1Y4N3NaUWswS2V6VmcxS0xBNUExdFZjYUZRNFcyZ0oyZnNoZTZJRDRxYzJkZ3RVbERXZlZ6WU5naVlucWQ3RHNvWVMzWXloX3FsaEdRVVcyMlhac1NFS2UwOTN0elhqTndxd0k?oc=5",
+   "source": "GOV.KZ",
+   "published": "2026-12-08T17:01:03+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Логистика и терминалы"
+   ],
+   "id": "e1e2afa037df1435",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": []
+  },
+  {
+   "title": "The Iran War Is Reshaping China's Eurasian Trade Routes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHp6VGlDN3U3ZU5acUxmLW1OLWFycmVRNkdaQXhKZ1o5UG9qeHU0dkxFYlFyOU50OWI3ekpEaUVUc0l4bVFUbnBfRDYtWVZBVi1TdG8zaTNTZC13b2JGa3VOSmdfTnJneTctWnQ0bE1ZS0hkVlZGbjFOVE5ocGhiTF9QRXdHMFZkQVIxVnlGb3pLQlo1S2VKRHlCazd3d9IBowFBVV95cUxPVGFtelZlNDBoblFTMWNSUkF4eWpWR0NwMEFlSE1fMFdYa1ZtV2hEcnE3R1p1aWtjWTRWbEpqNlFtLWwxOUFkY2w5VXV0dHI2Y2RCeUZ6VS1hWlNENzFZU3I2cnBUSTE0SDRfRy1SN0czdVo5YmZDaGFzRFdYMWxuZGtRQ2lrdVN4OWNyY3JXVnFvUXpxMnFhdVBQb0ZpTDFydGN3?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Транзит Китай — Европа"
+   ],
+   "id": "b33e7e46206a6e8d",
+   "categories": [
+    "Транзит Китай — Европа"
+   ],
+   "regions": [
+    "Китай"
+   ]
+  },
+  {
+   "title": "Введены новые расписания поездов и сокращено количество рейсов, протесты продолжаются: «Цены на билеты также вырастут».",
+   "url": "https://news.google.com/rss/articles/CBMi-wZBVV95cUxNVFY5b0JYREtRSHhaTUJjSjNlSGlnVHpkNmx1RlFzcHl6WlU0bER3bGdscGRTbDBVcWttaTRTbU1xR2FfeFVvaG9oQlNlQ2Z1ZG1jaHp1V2pnQ1B0bDdleUpCSFdwcW4zQ243T3poWjAtRS1rbV9PUDNzYkdWMXpYMkpjN3BTbUktSlhKMTAxRFBtZDUtTUUwZkk0M2dfSnpRWTNSOHZtRGJZUmdLbjJFVjlRdTU1R0ozY05lZ2RYal9VZjJzQlVsZzFudENfNkVtQ3RmTXFvZklZdG9pLXkxcFVHYzExc3Bib0QwV3pUa3ZBQ3RVZFplUnpQSUdwQlNETjdxalNONWVWVGxXZVczOXZNU19GQ04tMXF0dFNpR2hScFBmN3JvcEsxQjRHaWw2RG8tV2kxZXFHUlZVQkpPRVNXdXZHNVNFNDlBX1laMDRUc0xSQ0V2NGozdk1yR0dQclJ3OFN3ckllZnNqU1JxMlpvMk9pLUJLb0hNaGFCdVJoemFQN1R1d2luRVBYcS0wUTZoSFo3bzlIZnR0TVFsYUVMbnV3YTYwc1RMSDdON3BYcVk3V01FYkE2SG0tSWNzU01oYnFGYThaWjdpZ0U5dXcxZDFBbWpaRjdvV0ptMl9YSEdYNnppVnBwVl81bTRsTFYxSndwVVl6QUZJSF9WcjVSSkc3cUJkTUlfeHhIZk9GbFkxdUVrQm1CQUU1T0hWYnJfdXB5RVVJTXJmNDJmV2Zqa1RyMEYteXktRjBraVd5MFVLYWtnNldXbUdCNlNyN1VXbXEzY2JJVVBuYWFSSVI3anRPZEhYMUlZWHQ1dTF0U3A3eWE1Nm45dS1SNE8xUVFxcXFKZGh4Z2VrS2lXRDV5NWNIQUctMGxMcjFkeTdWeEhnZUp0V2REMERnRGpQazFTRnRDUDBvc0pvNUhQUUR1dWp2N3gtRlNfS1pLcFo4ZzljUDR5cTRZd3g1NWp1RlZQa1R1UUI4MWhSSks4emlfSHJCNndzSnFmY0FRSWRWWkJnalZ0QV9ab3F4QnlEcFdLbFVhOFJTVEUwc211Smo4STlza2x2VlJlOXV0OU1SSTNMY0pMNkYzSmt0MklKTzhZZnhLSExyR0VMNXZIQ0d4c01MOEk0bVNudjR1aHFPZUtrMkZKSGswNkRrc3ZiaDd5SlhhRWs3X3fSAYMHQVVfeXFMTjBzSjRFYVlIS3dqN3BpcE5YU1MxNHFpQng5T2p5U28xRVVZRFphTGpIN002cVJTTVh0YjdtSUROQ1liVFhEYnJlOHdJV2tZR2d2VTBmUTdoS09hdG80U29kcUJtSnhyUzM3Y1BtYlVORXhzaEdyME41TUE4SFFqYTg1Z1N6c2lEWVVlY29kdEp1MzU4U1hRQjNxSkVJaE9VYjhmTW9sdV9FWmkyMTVNZVdjM0RxNlpRMjdqYVg3OGV1SHFZV3Myclo0T3ZNS2E3eUNtemFwdmY5UVpWQUJSTWRvYzctRmRwUlVjMFhMZjN6c3gwT2dtamwzVF9WSmR5UWtXSElVeldIbG1BQ1R2Xzd6SG5NbXd1eWNuY1ZZRmx0VVc2cU1FZFdnSG1Dd1g5Mk9GRnJOUjNJMkRzeDFYaTF0RW1hZUdtR01xWjN0SHBNVzVJbWNrWVFST0ROSkdENFp4bWM5Z0o4bGJsckNFR1JHdEFHbDJBdGwzLU9vV1BnUGttRERIRVRTMHhYdmwwcXBuYkFEYTN6UlY4QWR2dU02OERueXlGWnVzLUxrRW5jYjJyQm9iYU5GRzFKUHhkWXgyMERRRDRQWXh4T0E1SVZPYnVsYnpjQ3RoUWliNlV0UndNYl9mZVNvdnlDLTZrUjd4WEJEelR4N0wyT3VRaUg1UjBuMEcwaDJIa1FGU05vaDl3WWVDcW1JSzJvbk0yeUg4S2ZFN3kwZm5VWk9rd2IxMGxLVFRuOFdvMm1kd3NkVm1pOEViV2NELUpCb0psY2M1TEZxV01hOTh6WEF1VENfS0tPOTBZbFA2dUwxSTN5SzhhRkwwNXJ3OGZFX1JWd2JzNGppQUVHWndvNEw3SUZnZGc1QWxEOGNRYmVLRTd0cVFoN1FUaDBjSkx0RUlCRFdwc0hQSVE5VEtFUnl1UlNxOW4wcjhqY0tzSzBSUVczcFdVRG5GdFhCTGZ5YnZ5RVYxbS11WWZycHlOZjhHMlN0S1BoYWdWQ1ozeGtwSkdSWVVOSmNOMWJpQ0gzdWhCS3lRS2hTM3VmdTFwQ2U1MTBVcW5leHZpVHBZRFM4RlR1eEZkQWt6dGQyVXZoTzVVZVFpdkNvYlhxMVA3WEFHY19lVjRTNW52dldwX3hNVlljQWJNeHNqMkt4WGg5QnQ5bTBFMzBxQmxkRmpqcmlITU5hbWs?oc=5",
+   "source": "L'Unione Sarda",
+   "published": "2026-12-08T16:56:19+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "91dadf800b6758a7",
+   "categories": [
+    "Тарифы и регулирование"
+   ],
+   "regions": []
+  },
+  {
+   "title": "КТЖ создаст рабочую группу из-за жалоб пассажиров на новые вагоны Stadler - Seven News - «Седьмой канал»",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOG1JVHhYV2Rwa1VGLVJIdzhRTjJuaTNPeno1NXZkLW9IMU42R1puOHRucDEyVzl2WWw0VHpJenhZS2FabkNJSERJNkhCUVVaTW1zZG1wNXdLa2U4QXI2NHNIZWRZMUZ3NVBxRHlCMUd6LXBzVFgtdWhnZ1d6bTBxQzRVakVMLVh2M21FMEpPbTZsUlFER3NTTjdPNkZRa0l0dlV5a2tfSEFaSk5wT3BlczFFSHR3MkFMX2FDUQ?oc=5",
+   "source": "Жетінші арна",
+   "published": "2026-12-08T16:45:03+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Вагонный парк и подвижной состав"
+   ],
+   "id": "d8f73eec7d4cc1c5",
+   "categories": [
+    "Вагонный парк и подвижной состав"
    ],
    "regions": [
     "Казахстан"
@@ -79,6 +616,61 @@
    "regions": []
   },
   {
+   "title": "Астана — город возможностей, открытый для инвестиций, инноваций и новых идей",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VMkJXaUNPS1J6X080d0tkcHU3X2JvbEhhemZaellEakhKcTN4YjhuaHU4RVk4bEU1cmdPTmNZRFVXMEJXa2N2QVk3alBKVXdGVkxRZnZtanItaXdSUW82enVQak0zRFBjR2lmX0x4REJ3Q1R1eHhF?oc=5",
+   "source": "GOV.KZ",
+   "published": "2026-12-08T16:07:54+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Логистика и терминалы"
+   ],
+   "id": "8084ae96852f853f",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "Минэкономразвития сообщило, что инфляция в России на 30 ноября составила 7,26%",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WdkQ2ZnFaREN1c0pMWDlIMmEtN3d4ZUJXRXU5Ujh4Uzl3eGFhVWZuT1JsMzYzWGNteFFTdUZTM3dDb2VrNG56czdQX01PbDZIM2hCWjE3cDNVU1ZjQm9ZQ25pY1g4NzU5?oc=5",
+   "source": "Newsroom24",
+   "published": "2026-12-08T15:58:28+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "31a4ab2e2db3671c",
+   "categories": [
+    "Тарифы и регулирование"
+   ],
+   "regions": [
+    "Россия"
+   ]
+  },
+  {
+   "title": "Объемы погрузки железной и марганцевой руды в Петербурге выросли в 69 раз",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHJXcVFCSHdpMG5xTk1XNkxmMjhLS0NZYTNLX3A0ZUMzVklXMk5ic1FHMDRuRFRjQjBRUGVCR3A2dWpKNGk5RXlodnhaUXllMDFyR2N4dExXZmV2TmVBTU1tMFFQaWJhT1diSnlSdHUwSVBXbHNRRmhrQVFvd3UycmVzcUduWk9mdzlTelUtSWwwZnY4a1ZPNW1MUk5kOFIydWJR?oc=5",
+   "source": "Business FM Санкт-Петербург",
+   "published": "2026-12-08T15:49:31+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "5954d1310c2cca2f",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": []
+  },
+  {
    "title": "321 миллион тонн \"мимо кассы\": железная дорога проигрывает не ценой, а тремя окнами вместо одного",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42MW9uRHZpSmI4NmhrOEppX205a3Z0NGI0QTROdWstc0UyV2VZOFdvODlHZjlqVDItTXN0Ym93MENIeWJ2N3IwVnk4UF9Jb1k4MGJOZkl3R21GaktETzczREEtdlBFQS1GZmZPZVludHZVVTlmU0NrOGhHUmFVUQ?oc=5",
    "source": "Правда.Ру",
@@ -115,6 +707,27 @@
    ]
   },
   {
+   "title": "Новости - После жалоб пассажиров глава КТЖ лично проверил вагоны Stadler",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tbGJjUkRia1BwZmFkVnNXNXhyX3hfZGd1WVBaVlR6WFJMMW9ISXFyZFFTY3NiaG1PSllqX19KUEozakttLTUxMEJPNXc3TWt0U2JacTlvR01Xdw?oc=5",
+   "source": "https://www.ktk.kz",
+   "published": "2026-12-08T15:19:15+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки",
+    "Вагонный парк и подвижной состав"
+   ],
+   "also": [],
+   "id": "8fe758d962ffbb22",
+   "categories": [
+    "Вагонный парк и подвижной состав"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
    "title": "Новое повышение тарифов Укрзализныци может ударить по самой компании: что предлагают взамен",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUTZ1UnpoMUFGYjB2WXlyakp5YVBSMFNVSXhkM2VXOHdncFdhc0pZakNFS21nOGp0ZUo5UGVXOUY4TDZZbV9EenpRZTVhZ3hOSGdhOXItb2Z2eHB5TVlYTk13YnlNSndpd2lOSzJtMFhPYzNWSlpMOGlxcFREOTQ5Vkx0Sy1rM1VzNGczR2Q3dkVMcjhQa1F5QjhVNEhuUm14cUJyRGlqYUtFVTRzOFpwcF9n0gG3AUFVX3lxTE5yUXczT01iVW5aX1lpaXpFbnlCOGNWRTY3eXNfWkV1TkJ6S2JWaE5jcFI0WndIdkRTU0V5ZlFJblFmeWJ2UVR0Mk80WXl0TUl4WHBULV9qUmFyTVgxYVBnQzRrYk05VGpMSGpJSks5dTVsQUFFR29rQy16UjhrZ0tRYWFOLXdYc2dkTjdUTWV0VzRLSHZxSzNheW1HdFVNY0JvQVktTHhmeXBvTDNhMlJ6cm5oN3ZvRQ?oc=5",
    "source": "24 Канал",
@@ -130,6 +743,44 @@
     "Тарифы и регулирование"
    ],
    "regions": []
+  },
+  {
+   "title": "Новый глава КТЖ проверил железнодорожную инфраструктуру",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2Z1dTNobC1OWU5oVkxPaHpLalRBNFZLRl9vSG42aktlaHFzUWx6U3ZaLW1HVDA3ZXNnN1gxbEQ2Vk1zTTN2TDdCRXBuT245RmN6U1F0NkoyV1FNRVduT1hpYjdiS2VnUjd0ZUJmTmRBVjJrNWRkbVc2RTE2dW5HUGtEYms4R25nMVU4bmJULU16bHI0UVY3ZkEwc9IBoAFBVV95cUxOaVdQWGlCcldwaXpLR0c5aWxRWXZsNFFldHhFTWZPdjNyV2hfMGZYSU80Nnd1WnYzN2RYSWxvZ0dtN011VUtESUdfQl9oNGJQMVFNVFZWYkJmQWRJOWdnUG9FYXEtWkdWRUhmdm02VGkzT0pEbjZPZGRWTVU2M2ZQeWIxaTV5ZHZ4M3VxNzduUkhaczcxR2dLa2FaQjJ5cElH?oc=5",
+   "source": "24.kz",
+   "published": "2026-12-08T15:15:43+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "2dc33cbe573ab05d",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "China finalises design of 400 km/h high speed train",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQjYxSmliVUQzSkZ0QWNFVWlsbE5XY0NmLXAtNjlzQWZveFBIT1MyT0hDRHJXSlp2T3RpZm1hUi11bXFwbmVPUzYyTmxCNFpZQ1AxQy14MTVibWQ3TmhHZDBRUTVHX3lNZ2o3dXFwNl9EanVnam4zU0ljOTdYQ1MwZVdGQ05hNTIzcXJza21kbUdONGtTV1NfdWN3TlVDdTUtS21wUzh1MUM?oc=5",
+   "source": "Railway Gazette International",
+   "published": "2026-12-08T15:07:55+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Транзит Китай — Европа"
+   ],
+   "id": "6145d0094f7a7ba5",
+   "categories": [
+    "Транзит Китай — Европа"
+   ],
+   "regions": [
+    "Китай"
+   ]
   },
   {
    "title": "Новое повышение тарифов углубит финансовый кризис \"Укрзалізниці\" – Федерация работодателей транспорта",
@@ -293,6 +944,21 @@
    "regions": []
   },
   {
+   "title": "GB Railfreight to lease 25 sets of twin intermodal wagons",
+   "url": "https://www.railfreight.com/intermodal/2026/12/08/gb-railfreight-to-lease-twin-intermodal-wagons-with-damped-y33-bogies/",
+   "source": "RailFreight.com",
+   "published": "2026-12-08T14:23:52+00:00",
+   "summary": "UK private operator GB Railfreight will lease 25 sets of twin intermodal wagons from Porterbrook, which said they will be the first to have damped…",
+   "lang": "en",
+   "via": "RailFreight.com",
+   "q_topics": [],
+   "id": "4be40e95153e99f4",
+   "categories": [
+    "Вагонный парк и подвижной состав"
+   ],
+   "regions": []
+  },
+  {
    "title": "Саммит ОЭС в Тегеране усилил роль Центральной Азии в экономике Евразии",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NWGplZEpJQm45SnNkYXpVSmlITDVYZ0tsbHBiOER4aEppLW1hQkczTDZvMDcwRnhjZXJralNwOTFtckdkNkFlVEdrS0NmUQ?oc=5",
    "source": "Asiais.ru",
@@ -328,7 +994,8 @@
    ],
    "regions": [
     "Казахстан"
-   ]
+   ],
+   "also": []
   },
   {
    "title": "Узбекистан открывает новые перспективы для инвестиций в транспортно-логистическую сферу",
@@ -366,25 +1033,6 @@
     "Инфраструктура и стройка"
    ],
    "regions": []
-  },
-  {
-   "title": "“Разговор будет коротким“: глава КТЖ раскритиковал темпы реконструкции вокзалов",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1dmZkhxSVF5UWtWaktsQ2Ztc19ZM1B3c0ljNXFWVmozRGFLYmsyaXVVcjdiVVYya1FrSWhkWFFyYlVOblBPaC0yMzdZMGttLTBfUGNOeWNCbVFpU0E1TjNCOHFKY2x2VnNxZV9vYk9BWDdlaS1NTC0wMG5YTmdGWU04NXg2Tzc4ZHFQX09pMFIxblpnbXBqNnB3?oc=5",
-   "source": "TengriNews",
-   "published": "2026-12-08T14:02:32+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "0731704497c94015",
-   "categories": [
-    "Инфраструктура и стройка"
-   ],
-   "regions": [
-    "Казахстан"
-   ]
   },
   {
    "title": "Uzbekistan, JBIC sign deal to expand transport infrastructure financing",
@@ -439,25 +1087,6 @@
    ],
    "regions": [
     "Китай"
-   ]
-  },
-  {
-   "title": "IPO КТЖ отложили на неопределенный срок",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzTzZfR2NGeXo2eHc2TVpUanYxRGVldG9sQzRSdUJRRUFaTTROV29JOXZyaGk4NF9kNHR2REpEdXBFX0RXdnhGMmlR?oc=5",
-   "source": "Ак Жайык",
-   "published": "2026-12-08T13:45:11+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "d05eab6e57e47219",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": [
-    "Казахстан"
    ]
   },
   {
@@ -517,7 +1146,7 @@
    "title": "Kazakh Transport Ministry, Presight sign deal to develop national road monitoring system",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YcGl4NEtBdVZNdERjQk41NnJBZWNjMko0dVpIMUFadGFfTXRNV2dlblkzWmVnSE9wOHlleDZLUm56Z2xaNVhBSERxQUE5aldSeDNxWV9qWWNnZ0g1bi00?oc=5",
    "source": "Trend News Agency",
-   "published": "2026-12-08T13:38:45+00:00",
+   "published": "2026-12-08T13:38:00+00:00",
    "summary": "",
    "lang": "en",
    "via": "Google News",
@@ -531,6 +1160,23 @@
    "regions": [
     "Казахстан"
    ]
+  },
+  {
+   "title": "Пашинян: Армения заказала проекты строительства железной дороги и автомагистрали в рамках проекта ТRIPP",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPdEJhbnE3RXJPaTJ2VWh6UExlZ3Zfa2VtVGtOOUkzUHBTQjlsUTlvZV9qSDlZX3JDLTZvRndXVEJ2QXA3QU5FSWZERHBOd19DeExGSVBCWlp1UllIN21EcFJtbU5ocjdFQ1paZl9zajhBZGZYbVBBa0R1R2k4aTJpMFB6RjZleWllTkhPNjZ3cFRMc3U1bVByVEtfYUlFN0tnQldtbE8zYnB2OE1wd2FSY090RVQtUU50UnRlUmlLa2IyQm1QcWJnQ0libHpyMGVJTEpCS2VZMDRfRUVyUWMtQkd6bjBLNlRQbkVUMDBFUmhCdXZuNHdMSzFTcldJeFVJcXlTZGxvTGEyR3daZGMzSmJmNkVJMy1yRXQtTnI3cUxtcUhZd0J5cGxBZXBlVnQ4VFpfQVNTN3lxRjNFUHJ5eVp4LW15SHVyOXhfVG5STGY?oc=5",
+   "source": "Общественное Радио Армении",
+   "published": "2026-12-08T13:34:27+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Инфраструктура и стройка"
+   ],
+   "id": "83d468008c3c4f10",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": []
   },
   {
    "title": "Глава КТЖ потребовал ускорить стройку железной дороги в Китай",
@@ -609,6 +1255,27 @@
    ]
   },
   {
+   "title": "GB Railfreight Orders 25 Twin Intermodal Wagons",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMDFKQ2V3QmlZdEdaS0IxZ19WVWhITTBNUzlpTF9rd3A5enlDZWhINENGZjVCZjBZOHZWQmpGNUY3aFVfZERCbGtZaUV0WVJwY2x3UmhJVW1iN1lmTEpLRURycEMzNEdFVURWWlh2SFlmN094M1djNUE0U2JjZXdqbHVnUWtrZFRKYk4wMQ?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-08T13:17:00+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Вагонный парк и подвижной состав",
+    "Транзит Китай — Европа"
+   ],
+   "also": [
+    "RAILMARKET.com"
+   ],
+   "id": "22e2949ab36a9eae",
+   "categories": [
+    "Вагонный парк и подвижной состав"
+   ],
+   "regions": []
+  },
+  {
    "title": "Туркменистан привлёк 9,5 млрд долларов китайских инвестиций",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZUZCeWw0SE1QSzcwR09oVXhpYTNtV1k1WmNxNUN6RG9zWGtveTQwaG1aY2U3RmcyelhnSnJlYkdFeDFqaHVGREJpcGhyblNTWHRPRjUxRnNvRXFIZURkTlJCdklIVGJMVzZlQWtRMnNCUFJyWE5tSkJPN2p5R0NNMi1FWVZXbTh0ME4wQmQtNE0?oc=5",
    "source": "vestiabad.ru",
@@ -626,7 +1293,8 @@
    "regions": [
     "Китай",
     "Центральная Азия"
-   ]
+   ],
+   "also": []
   },
   {
    "title": "IPO КТЖ поставили на паузу, пока правительство и \"Самрук-Казына\" пересматривают планы",
@@ -645,6 +1313,24 @@
    ],
    "regions": [
     "Казахстан"
+   ]
+  },
+  {
+   "title": "Naviland Cargo triples frequency on new Paris–Lehrte intermodal train",
+   "url": "https://www.railfreight.com/railfreight/2026/12/08/naviland-cargo-triples-frequency-on-new-paris-lehrte-intermodal-train/",
+   "source": "RailFreight.com",
+   "published": "2026-12-08T13:13:13+00:00",
+   "summary": "The combined transport specialist Naviland Cargo is running a new regular container service between Valenton, near Paris, and Lehrte in Germany. The train started as…",
+   "lang": "en",
+   "via": "RailFreight.com",
+   "q_topics": [],
+   "id": "5359cbbdc1408217",
+   "categories": [
+    "Транзит Китай — Европа",
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Европа"
    ]
   },
   {
@@ -685,15 +1371,16 @@
   },
   {
    "title": "Страны Центральной Азии стремятся развивать торговлю через Иран после саммита ОЭС",
-   "url": "https://news.google.com/rss/articles/CBMirgVBVV95cUxOaUZwUjRlcDJfNHVEZ3otLXFfN2F2QXpmVnVaZVpTd3dJMjYwZE1KeTBFSG83aDdNa093SnhRdU1nMEVRQ1JrRUIybS15eVloRzJCUXo0M3BqcEozeWpKbGk5TmpNVUlpZEcwT0hVenZ6VDhydHNRQUdsTkJ3LWhrLXRoSG9Pdm9YSTdTa0JJNU14WnVlM1pUUDdFYlpWR1l3cGpkaDk1R09RclNhTzd5Q1BrbTJYdi1SbHRNMngyaGJOY1dvU21uc3BzajZ4WDg0dEZSVm8xRU05d0lEcmJhZ1ZqeGo3ajlRSERSTUdoRDN2aGplYzhUbEVIMW8tbEROLVpEY1YxUngyWFppZlctU3l2bExsWmVYU2NHTkZMajB0SjZqTF8wdHFmVlBmdXF3Y1htMlZYNXJpcmw3ek1wU09CRHZvU2ZERjFRUk9MSjJvT28yWjJFSHFubVRxOXA4LUlPZHBlRkdIRlJ6MzVBRWZvaEY1djFtcWtOYVpSaHd5Tm9iM3NFc2FsMHNIMEtWakZZNmI2MHVaem9Pb0ttWG5pVGtYUEFhb2hhQ0I5YVpwSGx1N3FxNGlZQnZhbHVES3c3a1ZtUjRJdFFDTW9DYng4UWRMTEI1VXVVc2NCRTJIeXlNWTFMelR6WWFQYnh3QWl6bEVKQW1LeEY4b25QZXA0U3dST3dRdzhKcG1nYXE2cmVROGNPSXA5ZmgxSml5ZEctbkdOQW1sQ2EyNE1oT1BGV0ZpU2N5UnM2aEZjejFreW1NZHNJbGJ6cFNHVFFoeU5RdVRIX2RCNFp6YXFUZGY1QmJaSHNkU05xaTFFYklyaVh4TVJNWkxHTmx1S0RFUHZNQ1VLaEtwVlVjajM2UjhERWJ3OUFjanlHZ1hhZ3dXZXdDeUFNM3VyMG91UdIBrgVBVV95cUxOaUZwUjRlcDJfNHVEZ3otLXFfN2F2QXpmVnVaZVpTd3dJMjYwZE1KeTBFSG83aDdNa093SnhRdU1nMEVRQ1JrRUIybS15eVloRzJCUXo0M3BqcEozeWpKbGk5TmpNVUlpZEcwT0hVenZ6VDhydHNRQUdsTkJ3LWhrLXRoSG9Pdm9YSTdTa0JJNU14WnVlM1pUUDdFYlpWR1l3cGpkaDk1R09RclNhTzd5Q1BrbTJYdi1SbHRNMngyaGJOY1dvU21uc3BzajZ4WDg0dEZSVm8xRU05d0lEcmJhZ1ZqeGo3ajlRSERSTUdoRDN2aGplYzhUbEVIMW8tbEROLVpEY1YxUngyWFppZlctU3l2bExsWmVYU2NHTkZMajB0SjZqTF8wdHFmVlBmdXF3Y1htMlZYNXJpcmw3ek1wU09CRHZvU2ZERjFRUk9MSjJvT28yWjJFSHFubVRxOXA4LUlPZHBlRkdIRlJ6MzVBRWZvaEY1djFtcWtOYVpSaHd5Tm9iM3NFc2FsMHNIMEtWakZZNmI2MHVaem9Pb0ttWG5pVGtYUEFhb2hhQ0I5YVpwSGx1N3FxNGlZQnZhbHVES3c3a1ZtUjRJdFFDTW9DYng4UWRMTEI1VXVVc2NCRTJIeXlNWTFMelR6WWFQYnh3QWl6bEVKQW1LeEY4b25QZXA0U3dST3dRdzhKcG1nYXE2cmVROGNPSXA5ZmgxSml5ZEctbkdOQW1sQ2EyNE1oT1BGV0ZpU2N5UnM2aEZjejFreW1NZHNJbGJ6cFNHVFFoeU5RdVRIX2RCNFp6YXFUZGY1QmJaSHNkU05xaTFFYklyaVh4TVJNWkxHTmx1S0RFUHZNQ1VLaEtwVlVjajM2UjhERWJ3OUFjanlHZ1hhZ3dXZXdDeUFNM3VyMG91UQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxNRFlQT0lJZDJncDJFdzQ4dXJVMkNWRHJwNTAwMDRHUmZtUFp0UjhwTXItRl9SUXBaVWtMUUFBc043dGRSOTY3V3FTTWMzMUx0cFJOVWR3VGZFWDk0Y3NTYnBoN2c2RG9HdHgtQXRMYldBYXNMZnBnUmNCVVBBQWNqZy1VTmctWTZfNER6eXVBY0ozWmRMY2tBcWpCOEppRDdUcEhiYzZFemRpTGx2ckVhU0xaTF91VGxEZVRwdnBDcTB2UGlXSVJsOUxuek8zTHlMSkZmVDJVUUFqcnZBcHhhQlJFNXk1T2p6ajAzc2RqNFQ2WU1XRzgteUVkci0zZWstY2dUUmxVcHI0cVJ2bWVXQVh1RWRhckNvSkdiTlJ3eVBPX0E4bV84emZYb0ZmeVFFSUg3WE1hRHFUd2dnRW5yMFlmWmdrZEdWSmp3Q3ByU1I0cFRuQXVicXljNElTSTRZTFhsN1EwcmgxVk9vYTBzMkZqREs3TlBmR0ZvMW9GY0xWQXhyd3JBSXhENVBIaTlCaXFZdExHR1FjOWcweF9VbVNCV1BSUnN1aWZRN1JmNkRTMUc0SHhhN3luX2hib2VKOUR2SE1zM0k5YTlfSU94eS1DeDZvSmxJSHZfc2k0RHZyaGFYdGkwbGh6aGUwU0w2dlEyNG1QRHU3YjB1b24xOGd3ekhaMy1XRTJadnRIQy15MUFSMlIxWVJwOWtxbHktY0RURzA1R0ZSc3o3elRJYjNqeEotcENhNHo3MldfY1E2M3VrVlh4YnU4WF95aUgxd0N5VUFSNUVpdENCV1FzOUNva0h2VldNWFUxZkR2X1JGbWxaTzdaS2RtX05kd3pfdzJqLUdIMEtLTVU2dzVBNlRBbDBnS3VCbmRHdGRUY2pYWTJsUmp3bNIBrgVBVV95cUxOaUZwUjRlcDJfNHVEZ3otLXFfN2F2QXpmVnVaZVpTd3dJMjYwZE1KeTBFSG83aDdNa093SnhRdU1nMEVRQ1JrRUIybS15eVloRzJCUXo0M3BqcEozeWpKbGk5TmpNVUlpZEcwT0hVenZ6VDhydHNRQUdsTkJ3LWhrLXRoSG9Pdm9YSTdTa0JJNU14WnVlM1pUUDdFYlpWR1l3cGpkaDk1R09RclNhTzd5Q1BrbTJYdi1SbHRNMngyaGJOY1dvU21uc3BzajZ4WDg0dEZSVm8xRU05d0lEcmJhZ1ZqeGo3ajlRSERSTUdoRDN2aGplYzhUbEVIMW8tbEROLVpEY1YxUngyWFppZlctU3l2bExsWmVYU2NHTkZMajB0SjZqTF8wdHFmVlBmdXF3Y1htMlZYNXJpcmw3ek1wU09CRHZvU2ZERjFRUk9MSjJvT28yWjJFSHFubVRxOXA4LUlPZHBlRkdIRlJ6MzVBRWZvaEY1djFtcWtOYVpSaHd5Tm9iM3NFc2FsMHNIMEtWakZZNmI2MHVaem9Pb0ttWG5pVGtYUEFhb2hhQ0I5YVpwSGx1N3FxNGlZQnZhbHVES3c3a1ZtUjRJdFFDTW9DYng4UWRMTEI1VXVVc2NCRTJIeXlNWTFMelR6WWFQYnh3QWl6bEVKQW1LeEY4b25QZXA0U3dST3dRdzhKcG1nYXE2cmVROGNPSXA5ZmgxSml5ZEctbkdOQW1sQ2EyNE1oT1BGV0ZpU2N5UnM2aEZjejFreW1NZHNJbGJ6cFNHVFFoeU5RdVRIX2RCNFp6YXFUZGY1QmJaSHNkU05xaTFFYklyaVh4TVJNWkxHTmx1S0RFUHZNQ1VLaEtwVlVjajM2UjhERWJ3OUFjanlHZ1hhZ3dXZXdDeUFNM3VyMG91UQ?oc=5",
    "source": "Tasnim",
-   "published": "2026-12-08T12:55:15+00:00",
+   "published": "2026-12-08T12:55:14+00:00",
    "summary": "",
    "lang": "ru",
    "via": "Google News",
    "q_topics": [
     "Логистика и терминалы"
    ],
+   "also": [],
    "id": "fde55f69daf5da66",
    "categories": [
     "Логистика и терминалы"
@@ -797,6 +1484,21 @@
    ]
   },
   {
+   "title": "Pordenone intermodal terminal looks for international private partner",
+   "url": "https://www.railfreight.com/business/2026/12/08/pordenone-intermodal-terminal-looks-for-international-private-partner/",
+   "source": "RailFreight.com",
+   "published": "2026-12-08T12:44:54+00:00",
+   "summary": "The Pordenone intermodal terminal has launched a tender to find a private partner for Pordenone Rail Hub, a new company that will manage and operate…",
+   "lang": "en",
+   "via": "RailFreight.com",
+   "q_topics": [],
+   "id": "7199e2d17481c6c0",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": []
+  },
+  {
    "title": "Экономика Туркестанской области выросла почти в три раза: на конференции партии «Әділет» подвели итоги развития региона",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ZZ3FpNVFKZnYwTTExSnZpUGxkX1Vsb0hUV284OGUxZHpfV056bk9Va1g0bVp0eFpBM3ZPNkFPN0x6UQ?oc=5",
    "source": "http://yujanka.kz/",
@@ -874,6 +1576,26 @@
     "Логистика и терминалы"
    ],
    "regions": []
+  },
+  {
+   "title": "Россия увеличила экспорт сыров и творога в страны СНГ, включая Узбекистан",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0k0VldicUdYcFB1Y18yTVNyV0staXFnTTRTeFAyWGEtVzRWeHFKcnAtT01NQWdTalRGTGYxWW5fQ184QWdEaWtoOExObUZ4R0stMDZBcGQza2M2c1VsOGtMYXpDRmhkWjJ6V0pYaGpCc3A5eFdrYV92dFlOVDVKakZoLU9uaWVsU0R3SWdEdzBzSXR3X2piOEhrWjcxVWYxVXoxcTNOUDg4RjBMbE5LT0dwMi1OdnJGNXk4?oc=5",
+   "source": "prospect.com.ru",
+   "published": "2026-12-08T12:31:42+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "5e288b407c6be23b",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Центральная Азия",
+    "Россия"
+   ]
   },
   {
    "title": "Казахстан поставил перед Россией вопрос беспрепятственного транзита пшеницы",
@@ -986,6 +1708,61 @@
    "regions": [
     "Каспий и Закавказье"
    ]
+  },
+  {
+   "title": "Парк вагонов ОВК на сети РЖД превысил 190 тысяч единиц (8 декабря 2026 г.)",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zUXVKY0x2QjlSdmRQci1NMzF3T0dHeDN4UkhqVlB6RUtPU0s5OUhZTlpqb0gtcVNLQkxWUlMyTEU1cHFQYU9MSUxFVjY2SFRyd3AtSk5jcFU4UFloN0dwZVUxNA?oc=5",
+   "source": "mondiara.com",
+   "published": "2026-12-08T12:06:07+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "3a188d9d36ec5320",
+   "categories": [
+    "Вагонный парк и подвижной состав"
+   ],
+   "regions": [
+    "Россия"
+   ]
+  },
+  {
+   "title": "РЖД установили скидки до 29,9% на экспортные перевозки грузов в Армению",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkU1hvY3JOVmtacjRqNWxJYzZ6VnE0NTZCVjZnOFZ4Vk9EeTZkeGhVMjNib0kxOEtwekdORV9jZE9JbWFFLUtpa2pFSWtEVG1TZmlFcXNfR25sT3FM?oc=5",
+   "source": "Finport.am",
+   "published": "2026-12-08T11:54:12+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Инфраструктура и стройка"
+   ],
+   "id": "8efe6ce76edd4867",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Россия"
+   ]
+  },
+  {
+   "title": "Самарцам объяснили, когда стабилизируется топливный рынок на фоне новых лимитов",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9MZ0ItNWo5c3oybFJ2c3VGRnJyX1ZaTEtNWE0yZ2liTkw3OEFpZXVHQ1VsUWV2cVl2czZjMUJ0SDktNkxC?oc=5",
+   "source": "Самарская газета",
+   "published": "2026-12-08T11:53:20+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "541ffd03a96eb7a5",
+   "categories": [
+    "Тарифы и регулирование"
+   ],
+   "regions": []
   },
   {
    "title": "Kazakhstan's KTZ postpones IPO as government reviews timeline - Fitch",
@@ -1374,6 +2151,21 @@
    ]
   },
   {
+   "title": "€27.5m upgrade for Brittany rail freight line",
+   "url": "https://www.railfreight.com/railfreight/2026/12/08/e27-5m-upgrade-for-brittany-rail-freight-line/",
+   "source": "RailFreight.com",
+   "published": "2026-12-08T10:36:08+00:00",
+   "summary": "A 60-kilometre stretch of freight rail in Brittany, in western France, is to benefit from a €27.5 million upgrade financed by the French State and…",
+   "lang": "en",
+   "via": "RailFreight.com",
+   "q_topics": [],
+   "id": "dd7bcebf81447286",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": []
+  },
+  {
    "title": "Евросоюз готов расширить финансовую поддержку модернизации каспийских портов Казахстана",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbURiN3pEcWpCbjVtV3BfbDdfWWVBTEZNTVJMOXlDZTVMeEJpVFdPTTlmM3Mxa3FydmtGajYzeHdkVThwNVlReVlSQjJ1dVRKTGJhb3dFUElRMkQ5WGlfWlkxaEg3ODkyMGk5YzhNM0Z4S21xd2RNTHdtb3dPOTgwYkR3NTFSYjJ0dFN3eF9Gd2NlSUZsRnhvREpiaGxuZmRIdS13Mk1CTVQzQ3hfWEJGUVVCOGtIbGdRajNBYkh3YmZXNUdN?oc=5",
    "source": "AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi",
@@ -1393,6 +2185,9 @@
     "Казахстан",
     "Каспий и Закавказье",
     "Европа"
+   ],
+   "also": [
+    "Yeni Müsavat"
    ]
   },
   {
@@ -1491,6 +2286,9 @@
    "regions": [
     "Китай",
     "Центральная Азия"
+   ],
+   "also": [
+    "Вести.kg"
    ]
   },
   {
@@ -1681,6 +2479,24 @@
    "regions": []
   },
   {
+   "title": "TAZARA Receives First 300 Container Flat Wagons",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOU53bDFOOVZBSUczUFRpUkVhYmdJaWZIVmwzQnVEYmlCTEMwS0R0WENCSDQ0Vy1aeG1GY0xTUEZ1NERPMWdweF8yakt1NndfX2VQeW1CM0dpT0tLTFB1WjJ6am5rVk81YWtCeGw4SmxUQmU5VTRkcERaYWhiQkZCbWEyTENqdGJVZEE?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-08T09:48:00+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Вагонный парк и подвижной состав"
+   ],
+   "id": "af4831aabc86aa08",
+   "categories": [
+    "Транзит Китай — Европа",
+    "Вагонный парк и подвижной состав"
+   ],
+   "regions": []
+  },
+  {
    "title": "Kazakhstan and Russia Discuss the Development of Trade, Economic, Transport and Logistics Cooperation",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12X3hTbmJvX0g3bVJIQVpNZks4Y05QUVdUQ3lwcGwtVzk2X2FJMXpIYi02OGRDT29DdVFqb3VfQS1sblhwakh1RW9jRzA2QkVLVHhiREdrRjlZRzVjRUZLekFQcFZYLVZPVkxiWlNB?oc=5",
    "source": "GOV.KZ",
@@ -1759,6 +2575,22 @@
    "regions": []
   },
   {
+   "title": "CargoBeamer starts building Italy’s largest terminal for non-craneable semi-trailers",
+   "url": "https://www.railfreight.com/railfreight/2026/12/08/cargobeamer-starts-building-italys-largest-terminal-for-non-craneable-semi-trailers/",
+   "source": "RailFreight.com",
+   "published": "2026-12-08T09:33:39+00:00",
+   "summary": "A new step for the modal shift from road to rail. Intermodal operator CargoBeamer is expanding its terminal in Domodossola, Italy, to handle 300,000 semi-trailers…",
+   "lang": "en",
+   "via": "RailFreight.com",
+   "q_topics": [],
+   "id": "cb30cd1840254a8e",
+   "categories": [
+    "Грузовые перевозки",
+    "Логистика и терминалы"
+   ],
+   "regions": []
+  },
+  {
    "title": "Азер Амирасланов: Азербайджан вступает в новый этап экономического развития",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNkstME14dkFaWmUxeVh3eFd2YTM2UV9idDh0aC1pSHNHTzJuLVhtOUlJLUMyS3FpcUVfMEJJSUpnbjhNYVUwZ0ljMmF5YVRWX21lMUVqb1E5M1J5WXhjRmFTRWlkMnlFZHpJZk9BTzl4WWd6MVllaEtPYlZwSlNjS3pxMFNqM2p0cHJ4TjN5OTZVSUtsTXJZUlZSNU5oMDRWdE9PZg?oc=5",
    "source": "Media.az",
@@ -1832,6 +2664,21 @@
     "Каспий и Закавказье",
     "Россия"
    ]
+  },
+  {
+   "title": "Rail Freight Group raises concerns over GBR track access",
+   "url": "https://www.railfreight.com/policy/2026/12/08/rail-freight-group-raises-concerns-over-gbr-track-access/",
+   "source": "RailFreight.com",
+   "published": "2026-12-08T09:17:06+00:00",
+   "summary": "The Rail Freight Group (RFG) has warned that proposed powers allowing Great British Railways (GBR) to amend track access contracts unilaterally could threaten the commercial…",
+   "lang": "en",
+   "via": "RailFreight.com",
+   "q_topics": [],
+   "id": "586b8aa84d13b318",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": []
   },
   {
    "title": "Как меняется рекламный рынок Центральной Азии: интервью с президентом ЦАРА Виктором Елисеевым",
@@ -1913,7 +2760,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY3BEWkcybHRRa21tZk5pRlFNZURtaHdlNlhRellEcTBkczN0WGk1VFc4U2w0MmNvNmc3VThxSTVuanlqWEwyMnVvbzllQXhSQXFYMWZDODRzVXhUczZhOGpGOHUxTUVjTmF1cTBnSTZqc3Y5WERzZnVHQURFb1NoSEdkTWxOZU8tQldkMjRrRDlyc3lWOExPUjEzM0hrRmRXVkZGc0tfTGt0OEk?oc=5",
    "source": "RailFreight.com",
    "published": "2026-12-08T08:59:25+00:00",
-   "summary": "",
+   "summary": "Latvian engineering company DIGAS will convert a Vietnam Railways (VNR) diesel freight locomotive to run entirely on hydrogen, using a retrofit kit designed and built…",
    "lang": "en",
    "via": "Google News",
    "q_topics": [
@@ -1923,7 +2770,8 @@
    "categories": [
     "Вагонный парк и подвижной состав"
    ],
-   "regions": []
+   "regions": [],
+   "also": []
   },
   {
    "title": "Новое повышение тарифов УЗ несет риски сокращения промпро...",
@@ -1958,6 +2806,23 @@
     "Грузовые перевозки"
    ],
    "regions": []
+  },
+  {
+   "title": "Registration opens for RailTech Europe 2027",
+   "url": "https://www.railfreight.com/technology/2026/12/08/registration-opens-for-2027-edition-of-railtech-europe-trade-fair-in-utrecht/",
+   "source": "RailFreight.com",
+   "published": "2026-12-08T08:46:45+00:00",
+   "summary": "Registration for RailTech Europe 2027, one of the largest rail events in the continent, is now open. At its 16th edition, the event will be…",
+   "lang": "en",
+   "via": "RailFreight.com",
+   "q_topics": [],
+   "id": "684c7269dd320358",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": [
+    "Европа"
+   ]
   },
   {
    "title": "Kazakhstan, Georgia discuss expanding TITR transport cooperation",
@@ -2018,25 +2883,6 @@
    ],
    "regions": [
     "Центральная Азия"
-   ]
-  },
-  {
-   "title": "Track laying completed on 2nd China-Mongolia cross-border railway",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSGtLTWlUT1RHanVScWhfaTNFNnY2OThEbXJWUzltZ2hUYnZoNXF3UmhIc19BdWR3b1kwQmFvUElJVUNzZXlTTlJLRGJPck4tTDdWYXh5YkRyakFleGNESDl3U0dxOWt1T29ZRzc3WW84NW80VVVoMTBqRWNXU1ZhNWh3?oc=5",
-   "source": "China Daily Global Edition",
-   "published": "2026-12-08T08:32:10+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "9eb699a8e9bed8c5",
-   "categories": [
-    "Транзит Китай — Европа"
-   ],
-   "regions": [
-    "Китай"
    ]
   },
   {
@@ -2113,6 +2959,28 @@
    "regions": []
   },
   {
+   "title": "Track laying completed on 2nd China-Mongolia cross-border railway",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwTm51SFNJb3F5dWhVVl94QldtY0pHbUNpMDg5YWRBeEotcVFwU2pjbFBmcUNDYjdURzBJQmRNekVIZ3RWdlg4TGphdllLT2tINEEwNFRvM0lXRDVQb3JMbFpkeG5ORDhTTEctbGxfRzZybDJxN0lnZXJkX2k?oc=5",
+   "source": "Xinhua",
+   "published": "2026-12-08T08:15:30+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Транзит Китай — Европа"
+   ],
+   "also": [
+    "China Daily Global Edition"
+   ],
+   "id": "9eb699a8e9bed8c5",
+   "categories": [
+    "Транзит Китай — Европа"
+   ],
+   "regions": [
+    "Китай"
+   ]
+  },
+  {
    "title": "Xi'an sees more balanced two-way flow in China-Europe freight traffic",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTkFXSVhqQ3drc3E1ZGttWXlLc2Q0WkpQU3dYV1Z4Y2hYZXdoNUJ3NXBHY25IckZReEJIYmVnWHhicWlQUXdWNXNoRWtrT3l0Q0hrelFMSnE3M0Foa0taeHJaMXQ5TGZwdnRNLXNrZVNMWVdOTnVPeC16Z1FfT29ZWWtKS2Z6dVI2MG55YjEwYmZVeFNDU3A4UWZxTVd2NEpkUU9CUnNXb01acFZNODNGZnVmcldLUkl2Vml1bQ?oc=5",
    "source": "巴士的報",
@@ -2167,6 +3035,25 @@
     "Тарифы и регулирование"
    ],
    "regions": []
+  },
+  {
+   "title": "Погрузка на сети ОАО «РЖД» в Иркутской области достигла за 11 месяцев 2026 года почти 40 млн тонн",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQkxWZzJCbUZFaktUaXIzTHAtQThLQ1l6YW1rUWctTkVGVV9nNEtFOXdob3N2UV9pQ0FKb2poMzdCNUhDdDc5aFhxS0RTOFd1NVdpUngwSzNQeEwxenlhR1lpcFBlYm9DeDJZaWZwSzVwUXZReElhYVdVdlE4NXBIakEyTDFZLVhlZGNORHhjcUQwb0ppekNvLTk4cHdWQ1BLQ3lFV0VjSVRVRE53d0pTWk5qTVpydw?oc=5",
+   "source": "ИА \"Сибирские новости\"",
+   "published": "2026-12-08T08:06:33+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "d7412b84eee2dd6b",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Россия"
+   ]
   },
   {
    "title": "Погрузка на железной дороге в Вологодской области выросла на 6% в ноябре",
@@ -2263,6 +3150,45 @@
    "regions": [
     "Россия"
    ]
+  },
+  {
+   "title": "Пашинян заявил о планах по восстановлению железной дороги на границе с Азербайджаном",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY0lkX1h1dk8zWTBET3doaDI0U2VXdlJjRS1HZHZicVR3Y2R4dlQzNWZzajNWc1ZxWFJlbmNxdXNIZEFCMW9pT21NQi02MFVqWW9GQ1NqYWxieUtaZ21lOUVyOGhVcmNPS3p6Z3gyMEJPcE11dEJDTjhyYWVHcUJWamFBank0MUxjOGVMeTRwc3BXRnZ4M0tVVkFqM3c1QmFsSEZyNFY4SU1hRDJqOXA4MVlhQ2V3XzQ5SjRuVEVxMGpkVmFabU9nNm5qNGc?oc=5",
+   "source": "1News.az",
+   "published": "2026-12-08T07:30:00+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Инфраструктура и стройка"
+   ],
+   "id": "d225bdaa82221a68",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": [
+    "Каспий и Закавказье"
+   ]
+  },
+  {
+   "title": "Никол Пашинян: Армения не может препятствовать строительству железной дороги из Карса в Нахчыван",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTFRmVHR6TlkweFdTUXJONWRTem4yMFp5Z3h5YTRnUlBBSUVLSkVJdkR1ODA2N1dCZE5Ua1hVcjNobEc0WGtzSE0xczRVeHpfYnVNZzI4QkpWODItb1VWZzBwdV8xb2laOGFzV281aFl4NjNDaEtrVEZKZkJyOVFUSDBUUlQ1RWJneTZva0xJR0JEdExqU2paaHE5b05hU19lM2VSRDh3VnF6amtoMHlPWFZoYkFXQXlIR3Y1YWNleDh6ZW1ELXBoNWtWMEM?oc=5",
+   "source": "Apa.az",
+   "published": "2026-12-08T07:28:11+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Инфраструктура и стройка"
+   ],
+   "also": [
+    "1News.az"
+   ],
+   "id": "9aa8a24221dd948f",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": []
   },
   {
    "title": "В Баку проходит семинар, посвящённый истории, культуре и социальному развитию Синьцзяна",
@@ -2699,6 +3625,25 @@
    ],
    "regions": [
     "Казахстан"
+   ]
+  },
+  {
+   "title": "Глава МИД рассказал, как Кыргызстан готовится к работе в Совбезе ООН",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmExZzQ5T0xiOEFYNEJWZ1BmLVEtUzNWeDdjMDU2MjBSMGdmeGlDNmUyYWpuUFREeXZfMXF6YmF5eWhxSFhUV1ZiYkFrWGlqX1VZUWFUQklKVUlCRGxmQUVoSUtXbEZjUTBuVkpGb09qTmdkVjFvaG5qamtYQzlVaEtWRS11OG5CemlLbUgxejRsY3hXTmIyUTRuLXhqZUZpVkh4eWFtUm5ZLVNTZTRmQzZyLTg3Z0E?oc=5",
+   "source": "open.kg",
+   "published": "2026-12-08T05:02:21+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Инфраструктура и стройка"
+   ],
+   "id": "28420d1d37a78163",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": [
+    "Центральная Азия"
    ]
   },
   {
@@ -3196,6 +4141,42 @@
    "regions": []
   },
   {
+   "title": "В Иркутской области подорожает проезд в пригородных поездах",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GTmhTc0d0eV9GaWdGcUY5Q0o4UVJURXplMDQtMk96a3h4WjlxSE5USGpROUtfREpoanI1LXhQc2h4YmlnbWNyMjY4TVFDZw?oc=5",
+   "source": "IrkutskMedia",
+   "published": "2026-12-08T02:42:00+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Тарифы и регулирование"
+   ],
+   "id": "66647f2057fcdbee",
+   "categories": [
+    "Тарифы и регулирование"
+   ],
+   "regions": []
+  },
+  {
+   "title": "“Разговор будет коротким“: глава КТЖ раскритиковал темпы реконструкции вокзалов",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1dmZkhxSVF5UWtWaktsQ2Ztc19ZM1B3c0ljNXFWVmozRGFLYmsyaXVVcjdiVVYya1FrSWhkWFFyYlVOblBPaC0yMzdZMGttLTBfUGNOeWNCbVFpU0E1TjNCOHFKY2x2VnNxZV9vYk9BWDdlaS1NTC0wMG5YTmdGWU04NXg2Tzc4ZHFQX09pMFIxblpnbXBqNnB3?oc=5",
+   "source": "TengriNews",
+   "published": "2026-12-08T02:38:16+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "0731704497c94015",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
    "title": "Болгария и Узбекистан: новые горизонты сотрудничества",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN3phS1kxbDZnLVFLXzdtSzNFblpoNjB1bkg4Ynl4MEk5LUVNYzNSMmc1R252ME55UDV1MU9GS21mTkhSV05NcWxWRVExLU1Pd2RJSGZ4M2hPRUdNaUlNV1lCaEF5cTRUTGM4VzB5TDVfTzlTWFpXR0xrNk1iR1dTYmZqVEpoZExHUVdB?oc=5",
    "source": "egementimes.kz",
@@ -3226,10 +4207,31 @@
     "Грузовые перевозки",
     "Вагонный парк и подвижной состав"
    ],
-   "also": [],
+   "also": [
+    "Mail.KZ"
+   ],
    "id": "f0cae77f82451265",
    "categories": [
     "Вагонный парк и подвижной состав"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "IPO КТЖ отложили на неопределенный срок",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzTzZfR2NGeXo2eHc2TVpUanYxRGVldG9sQzRSdUJRRUFaTTROV29JOXZyaGk4NF9kNHR2REpEdXBFX0RXdnhGMmlR?oc=5",
+   "source": "Ак Жайык",
+   "published": "2026-12-08T01:45:30+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "d05eab6e57e47219",
+   "categories": [
+    "Грузовые перевозки"
    ],
    "regions": [
     "Казахстан"
@@ -3441,6 +4443,25 @@
    "id": "8e320850587cbfbd",
    "categories": [
     "Вагонный парк и подвижной состав"
+   ],
+   "regions": [
+    "Россия"
+   ]
+  },
+  {
+   "title": "РЖД установили скидку в 12,3% на экспортные перевозки зерна в Армению через погранпереход Самур",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTzcybEpEaUdpbWlsZm5yd2FXOUlxaXA0UlFOMlpiakQ2YjRYVHNWSzNEZjVHRWx2Mk9oRUR5WTBrUjZtdWl1cWhzNVlKWWU0aUNhUWtIYmRpTlJxX0pFeHl3SzZYZVdZRnpvMnpLVkxTNVlDXzlNR1RZbnJiOXg3SllTbC1LQjktaHpycEFPT0dSdjFYTjRFNWoxTmdmaG5wcTdOc01FSXh3Vk1fQnhPYTRIaExNa01XczNQUGwwN0FWQ1A2UEtSRG1mTlJPT01zYnhwYVVtZU1Vc0V5?oc=5",
+   "source": "Поле.РФ",
+   "published": "2026-12-07T21:21:44+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "ff9a0be8be26dbd8",
+   "categories": [
+    "Грузовые перевозки"
    ],
    "regions": [
     "Россия"
@@ -4832,6 +5853,23 @@
    ]
   },
   {
+   "title": "Три крупнейших железнодорожных оператора страны увеличили свою долю в общем объеме грузоперевозок до 26,4% по итогам января–сентября 2026 года, отмечают в INFOLine",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10NVh1VjJyT0R5TmxlVVV2TVA4eFk3dFZILUhMai12a2JCQW82Nld2YlYxeXNmS0ZxbGhBVlluYkZacnRKbWpUak1KQjB3SmNJTl9ua1UzMTFVbEJURkFv?oc=5",
+   "source": "infoline.spb.ru",
+   "published": "2026-12-07T11:56:54+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Вагонный парк и подвижной состав"
+   ],
+   "id": "7ae480f426827845",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": []
+  },
+  {
    "title": "Central Asia’s Southern Trade Ambitions After the Tehran Summit",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFI4S2Vqc1Bycnk0Q2tXcU5qNXY4UHdnd0J0akFVcFpCU1VaYXNYbHd4blJhTEVnXzhKSG1oUWtXLUFuTHlBc1NfS1pQMmFtN1VMNFVLNlhWYUZ4WENqdkJtNUtwbnkwYUppZHUtWkJ3Y1lyeEEwb1NLVE9jdUNEMlUzN2dhUFZJcDJJ?oc=5",
    "source": "The Times Of Central Asia",
@@ -4901,7 +5939,8 @@
    "categories": [
     "Грузовые перевозки"
    ],
-   "regions": []
+   "regions": [],
+   "also": []
   },
   {
    "title": "Война, голод и ИИ: Токаев выступил в Иордании на конференции",
@@ -4977,22 +6016,21 @@
    ]
   },
   {
-   "title": "Дороги Грузии переведут на цифровой мониторинг",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYzZrYldpTkNHX1lJN0ZjVXRJRkdydHFCLXFFU1BFOGdHTnlqVFZGNFNWdWNFUjlYX2ozeTF2M2tYOEpYM0dGSFhYWHFHTzZna09qOXVTWTVleExlQi16YnM3Wm15aWNOalRfNXdqb2EyMHNuZVFiRWdfMGJXSzdCRjYtWnV0d0XSAUpBVV95cUxQQ25NbzlNUk9ZWEg2LUx3X1doVmxfZVdtNTZFZjZudTBaOHVJeXQ1NGl6cjktemdzWGU3R2xOUFJpTUc2QnhtMkFPUQ?oc=5",
-   "source": "Вестник Кавказа",
-   "published": "2026-12-07T11:16:16+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Средний коридор и ТМТМ"
-   ],
-   "id": "0c30deac48b9ebfe",
+   "title": "Kaliningrad moves away from rail in favour of maritime logistics",
+   "url": "https://www.railfreight.com/railfreight/2026/12/07/kaliningrad-moves-away-from-rail-in-favour-of-maritime-logistics/",
+   "source": "RailFreight.com",
+   "published": "2026-12-07T11:15:34+00:00",
+   "summary": "The Russian exclave Kaliningrad recorded a notable drop in its rail loading figures in November. Russian Railways (RZD) says EU sanctions are part of the…",
+   "lang": "en",
+   "via": "RailFreight.com",
+   "q_topics": [],
+   "id": "3bdc91b9088825c1",
    "categories": [
-    "Средний коридор и ТМТМ"
+    "Тарифы и регулирование",
+    "Логистика и терминалы"
    ],
    "regions": [
-    "Каспий и Закавказье"
+    "Россия"
    ]
   },
   {
@@ -5341,6 +6379,21 @@
    ]
   },
   {
+   "title": "Bulgaria to lead construction of rail tunnel to North Macedonia",
+   "url": "https://www.railfreight.com/infrastructure/2026/12/07/bulgaria-to-lead-construction-of-rail-tunnel-to-north-macedonia/",
+   "source": "RailFreight.com",
+   "published": "2026-12-07T09:38:05+00:00",
+   "summary": "Bulgaria will take the lead in building the 2.4-kilometre railway tunnel that is set to become the first rail border crossing with North Macedonia. The…",
+   "lang": "en",
+   "via": "RailFreight.com",
+   "q_topics": [],
+   "id": "64054405703d56a6",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": []
+  },
+  {
    "title": "На перенос ЛЭП 35 кВ «Таран-Базар – Казарман» из зоны строительства ж/д планируют направить 37,8 млн сомов",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HVVRWRjk5VnA5bHBMbWw0STVwcGZaMTdBSGkzbTNlWF9RVHFWenJ4WnpJQ2lKTjFRd3VIMnVCNGtBOFM0aEpJVXZiONIBUEFVX3lxTE1LRVFKYlJGOVBwWXQ0YmlkT1BYVkUtak9nb00zaEhKZExTeE1kc2NFQ01XTEFfWHBWZnJnakZzUGpKdGp1T0JsSlVMV2hod0w5?oc=5",
    "source": "Tazabek.KG",
@@ -5558,7 +6611,8 @@
    ],
    "regions": [
     "Россия"
-   ]
+   ],
+   "also": []
   },
   {
    "title": "Индексация коммунальных тарифов и затраты на логистику повлияли на инфляцию в Дагестане - Нур - Свет",
@@ -5887,24 +6941,6 @@
    ]
   },
   {
-   "title": "Посол: Средний коридор придаст импульс развитию Южного Кавказа и соседних регионов",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5uWGltemJpcVlKQm1La1dwVEZHVE9QU1JKSUUteENnZFRIT1lzOFR3LW1jdnh2MGY3QTJORzFfMlZQa3pQRFE?oc=5",
-   "source": "Armiya.az",
-   "published": "2026-12-07T06:56:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Средний коридор и ТМТМ"
-   ],
-   "id": "938b89e641fb2a4b",
-   "categories": [
-    "Средний коридор и ТМТМ"
-   ],
-   "regions": [],
-   "also": []
-  },
-  {
    "title": "В bp раскрыли объемы добычи нефти и газа на АЧГ и Шах-Денизе",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEI3Y3BYOW11aVJ5VjlMbDJjZHI1OGZfM0JLUGt2YXRuUGNGRUFfUUdqWkc5SVFGeDVXQy1iZE11Um5Hdk5DU3lYejdmd2hKRkhreW1BS292cHRleW9SX1VFcm0yallSNW9EbG93Wk5TTDlveHJWQ2paV2YtbURHSFJqMFZZN2wwUGxldUdCRkJRNkJkd1JhM3YzQQ?oc=5",
    "source": "Vesti.az",
@@ -5916,6 +6952,26 @@
     "Средний коридор и ТМТМ"
    ],
    "id": "7f34d082b6967a45",
+   "categories": [
+    "Средний коридор и ТМТМ"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Посол: Средний коридор придаст импульс развитию Южного Кавказа и соседних регионов",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOakRNaEVrOV9pZ2tLbWhfSXRfSE1YNzlSdS03WXYwT3NTM25PdWlzM3VJdDZWMEJIU0pzOWcxTy04QzRKQ2t6b3JON0Z1TE4tSEh5UFJMWm9memJvVVRZTk9yaTEyeEZ2OWU1S3dZYXFwNHRTdENnSTNUSXVSZVJKaDBKNUVBNEZYZzJ5bklVdXU1ZVpnYmNuMlpnMUNpWHItUzJOTlRvVWRad2xTSFlWN1llNkk4SENlZURFTVE0TTVaZw?oc=5",
+   "source": "Report.az",
+   "published": "2026-12-07T06:55:54+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Средний коридор и ТМТМ"
+   ],
+   "also": [
+    "Armiya.az"
+   ],
+   "id": "938b89e641fb2a4b",
    "categories": [
     "Средний коридор и ТМТМ"
    ],
@@ -6721,6 +7777,25 @@
    "regions": []
   },
   {
+   "title": "Дороги Грузии переведут на цифровой мониторинг",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYzZrYldpTkNHX1lJN0ZjVXRJRkdydHFCLXFFU1BFOGdHTnlqVFZGNFNWdWNFUjlYX2ozeTF2M2tYOEpYM0dGSFhYWHFHTzZna09qOXVTWTVleExlQi16YnM3Wm15aWNOalRfNXdqb2EyMHNuZVFiRWdfMGJXSzdCRjYtWnV0d0XSAUpBVV95cUxQQ25NbzlNUk9ZWEg2LUx3X1doVmxfZVdtNTZFZjZudTBaOHVJeXQ1NGl6cjktemdzWGU3R2xOUFJpTUc2QnhtMkFPUQ?oc=5",
+   "source": "Вестник Кавказа",
+   "published": "2026-12-07T01:46:00+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Средний коридор и ТМТМ"
+   ],
+   "id": "0c30deac48b9ebfe",
+   "categories": [
+    "Средний коридор и ТМТМ"
+   ],
+   "regions": [
+    "Каспий и Закавказье"
+   ]
+  },
+  {
    "title": "Türkiye key to linking Europe, Middle Corridor through digital trade: UN",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHktdWhqMk9rVkd0YXQ0Z1JsdExyOTd3bWtRUFZZWjRIVHBEVFhUbzBacXV6ektSSGZEbEtBTDUwODRJdUpCRGlBTXhwU2Ffb25ORXkxcFVoajJxbmhCRUxEdmZxRHV2SjJRVFdxc2ZUemNQaC1IeS1hdzZJWFh6VmtfVkJRdHlqSF9XU1hOZllKX0hPMmtFeTF6YmcxZFNyTXNCNXVsOFQxN3o2Q0lCT1J6QXY?oc=5",
    "source": "Türkiye Today",
@@ -7309,6 +8384,23 @@
    "regions": [
     "Казахстан"
    ]
+  },
+  {
+   "title": "Саида Мирзиёева поблагодарила Первого вице-президента Мехрибан Алиеву",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNnlkMHhzdFNkTVc2RGJoX1p5LXA2b2VScGlDRlNBQXF3OG9OaUpzckp5YlEtdTJiakxPMTl5Y25VY0Nzd3MxekF4UURTU3VZcXFpVkx1eEdpRnVPR2pDZWtIMG1FUFpwNGxUR1MzbWFtOTVrbHlmQTAwSEE4NXVrVE9sa1d0akF3SG5tU21QMk5qSzJtdHIxVmFlc1ZqZWkzVUhxcg?oc=5",
+   "source": "Vesti.az",
+   "published": "2026-12-06T10:25:00+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Средний коридор и ТМТМ"
+   ],
+   "id": "a3bf9d1de9d3a46a",
+   "categories": [
+    "Средний коридор и ТМТМ"
+   ],
+   "regions": []
   },
   {
    "title": "Мультимодальный транспортно-логистический центр мощностью 300 тыс. ДФЭ в год построит новый резидент ТОР «Забайкалье»",
@@ -54938,1086 +56030,6 @@
     "Грузовые перевозки"
    ],
    "regions": []
-  },
-  {
-   "title": "Увязка потребления сельскохозяйственной продукции: повышение добавленной стоимости и стабилизация объемов производства.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONW9QQ2hPMDU4VUtScjN5SnFfVFYxbWtjWDdZODF1NFRac1dqQjdWdWNEU3RuUDlVd1NNWEFRWHZXRjdDWEtPdjAzWDNwVFRpMFVwNmZPSWU3QWRrczhScl9JWDhLWlJ0eUJUSkFoLVBuUWNqME8tOVFZQURzTlE5UGNDWHpIbDVBTkxKQg?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-11-20T02:15:23+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "9a58538668922114",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Романо сообщил, что «Бавария» значительно увеличит зарплату Олисе",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamJDdUxLNXQ1T2d6YlFNUlE1RkZTenJwejY3UWFzOXhJazBUSktFVU9SeWk1WkQ1R0JIdGQxSGxsSVY3R2NSbjltbnd3cnZNVWxOR00zQVVxZXRLRmRPS3otMEN1T1pwOVV4YnQ3S1FVQTVHM2FOYjkzMEVtWklvOG5LNXB4VWlNcXZ5UWt1c25mM2pPOWdBUWNUSlpWM0FSaks5Q3VjcDhCMG5tb0E?oc=5",
-   "source": "prospect.com.ru",
-   "published": "2026-11-20T02:02:45+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "61ef0291242941ae",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Новые вагоны Stadler вышли на маршруты в Казахстане: сколько стоят билеты и что внутри",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWhlYXdUaUdYN2I2R3VGeGJHejlCclBrZXlnMTJoZGwwQnNCQ2lTNHhGSUtLb3V2U2dEal9YYkh5NkFEbEpNMEN2eWdFYzRpRFpIalhyZkJ4emdHTURiazJseUtMS0FUbWd3MFZ5ZnN3S1ZNM2tpQlRacTVxQUpMMjVkbzhHb1p5M3lTNklSeU94bk1kSzNaWEJ5S1R4dGtYclE?oc=5",
-   "source": "TengriNews",
-   "published": "2026-11-20T01:53:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Вагонный парк и подвижной состав",
-    "Грузовые перевозки"
-   ],
-   "id": "c8f5c802c38a2035",
-   "categories": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "regions": [
-    "Казахстан"
-   ],
-   "also": [
-    "Новости Караганды"
-   ]
-  },
-  {
-   "title": "Kazakhstan's aluminum exports to EU reach 110,184 tons in 2025",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BVnJnLTdDMUtHS3RydVp0bmJ4UGVpWV9zam9VbU1kRkFJb296dUZLSFRxUXJmSzQxalRDaFZXN1k4cmZ0RDl0RXcwc1ZTWnJCVFlWVmtuUjZROTd5OUVN?oc=5",
-   "source": "Trend News Agency",
-   "published": "2026-11-20T00:29:00+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "3b5a6bf08f15a97c",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": [
-    "Казахстан"
-   ]
-  },
-  {
-   "title": "В Венгрии пожаловались на высокие тарифы на транзит СПГ",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRmJSZzZDcjNEbE9ySTU3c2JCNUcyTmxUM25BdjRKUmRNeHZOUklLVGQyekt5TkphcUFMV0V6SFpzM1VxREg2YUFmY2dYZk1Lc0pLUmxVVmxLc05nb01EU3dGMlpKSXM4UmJrNTh1aTY5UUtWSmlWdEkwU1drRXI5ZlhGa1N0cmV6TzIzbG5ubEpaVWFHX2RWVWkwOFo?oc=5",
-   "source": "prospect.com.ru",
-   "published": "2026-11-19T23:22:42+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "8cf8015ac16b48f6",
-   "categories": [
-    "Транзит Китай — Европа",
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Yakutia Shifts to Continuous Logistics Corridor to Bypass Seasonal Supply Windows",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVGFVdEw5dUpMZG1wdGlfdmtDdDl1eFlZY2tkeVBzeXNmWEsteVVHNTJEN1BLNndGLXZzYWFGSFJzX3BBdWRJTXh0bWMyMVRRd1NlRmtKbFk0OEhXUzVOWGdTTVpMRmtTRE5VLTBvOFh5UVJwajhEMVZYZnBSc3Mzd2xZYXFMX0U5Z3ZR?oc=5",
-   "source": "PravdaReport",
-   "published": "2026-11-19T22:27:05+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "4c7ec5aba35ee50a",
-   "categories": [
-    "Логистика и терминалы"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Президент Садыр Жапаров сделал заявление для СМИ по итогам переговоров с Президентом Узбекистана Шавкатом Мирзиёевым",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aOTA3WENGZ1EyMmhKc1lvVjlSOUdSOFh1WUs4Yld2RldtVDQ1eWhBRnZUTnVpdkRMWWhEVW1YOEoxNVdrRFZRcnBtRjQ5R2NtUmgwUWRNTEVubWZZZjNSQWI0S24tbHVuS3V2LQ?oc=5",
-   "source": "EGOV.KG",
-   "published": "2026-11-19T22:08:58+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Инфраструктура и стройка"
-   ],
-   "id": "16c76c8c218ebccb",
-   "categories": [
-    "Инфраструктура и стройка"
-   ],
-   "regions": [
-    "Центральная Азия"
-   ]
-  },
-  {
-   "title": "In Focus | New China-Laos railway connections could reshape trade – in Asean and beyond",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQekJraHViTXVGVXE3YmZSYmNMdm0wbEM5bzNtR2tlTTVScFpsTk84emc3aW14TVEwZkwxSGwzeTdXRk4tY2pNc3B1eTdvYW9tUGlqQWJVWGlRSi1MaUFhTlhSVHN3ZWY1dnYwQ1ZkSDRjNno1clpMZE1BNDVPUm9oZVNyZWY4MkVkZ2M1S2h4bkJtVTdLVnpmbXpkd04ydDRvOUFEdEtPQ1l6cF9ZNXVUdVhkQzZka3h2UkQtRkJLaVFmYWNaNnVWejlPZEFyaTc1OC1BRWV3ZVU0Zw?oc=5",
-   "source": "South China Morning Post",
-   "published": "2026-11-19T22:00:11+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "a670eabd30e2cb85",
-   "categories": [
-    "Транзит Китай — Европа"
-   ],
-   "regions": [
-    "Китай"
-   ],
-   "also": []
-  },
-  {
-   "title": "From durians to tourists: how the China-Laos railway could draw Asean closer",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQekJraHViTXVGVXE3YmZSYmNMdm0wbEM5bzNtR2tlTTVScFpsTk84emc3aW14TVEwZkwxSGwzeTdXRk4tY2pNc3B1eTdvYW9tUGlqQWJVWGlRSi1MaUFhTlhSVHN3ZWY1dnYwQ1ZkSDRjNno1clpMZE1BNDVPUm9oZVNyZWY4MkVkZ2M1S2h4bkJtVTdLVnpmbXpkd04ydDRvOUFEdEtPQ1l6cF9ZNXVUdVhkQzZka3h2UkQtRkJLaVFmYWNaNnVWejlPZEFyaTc1OC1BRWV3ZVU0Z9IB2gFBVV95cUxPMnJKcGh3dGQ5bFAyRmR3RnNjUm5GaWgtcFVsenNTM3dGLTZLNGZnamZCYm1JLVdOa2N3aEtfcU4wTzA4bzhDSk5jZWJqbUZfM1k2OTNRalB4ZU5ZOUdUMlR6TkdSY3JZQmJyMG4weEd1X0xrNWxHcnhkdFJyUnU1eGRnMUxXWjVDQldCemNRakpKLVZScmRTRzh6TzNKdFdlcFEzNHZ5RTN2NVdpSkRNb29RX0RQX0pTemM4YjctLVgtQ1VnSUExRURRY2tSTUU4RXNlTTRMOExUQQ?oc=5",
-   "source": "South China Morning Post",
-   "published": "2026-11-19T22:00:11+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "94d2ab305b0a521c",
-   "categories": [
-    "Транзит Китай — Европа"
-   ],
-   "regions": [
-    "Китай"
-   ]
-  },
-  {
-   "title": "Кыргызстан поддержал инициативу по климатоустойчивой инфраструктуре в ЦА",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMncwak4wbHBWOEFhQlI5UGZISVlFY05sc3dqNmJDZWU1YkxZb1VtWGZsb2VESWhITnlqVExTTnFpNHMxVU1NVFBfbTZyRzUzTXJEbE5ubE50dkRYZmVYUzAyT2ZFTFZlY0ZNX3FDWWlNZVdhT0FwZ0RaUi1NejAyU01CQ3p2S2NJd1FmTWQwQ0xnZlJVbkNkbUgtWjZIRDU2MG1hZVluckx6cU5NRWNKaHBVNF93bGQ0Vnc3U2tRWWRHUXc?oc=5",
-   "source": "Ритм Евразии",
-   "published": "2026-11-19T21:07:13+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Инфраструктура и стройка"
-   ],
-   "id": "b2d9db54a896a938",
-   "categories": [
-    "Инфраструктура и стройка"
-   ],
-   "regions": [
-    "Центральная Азия"
-   ]
-  },
-  {
-   "title": "Армению приобщают к Срединному коридору с черноморским ответвлением",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnZRaktYb0xMM0VfZW15SlpsNWp4eGpCcHhuY3V3MWFhVkUyNjhEaWpTYU5NWGFtRTh1bkJEVkt3a2ZYNGtHUDdjTDV5WVRqT3VlZWt6OGh0d0pxRGxaVGxRcGFXTjNockZPbjUtU0plMUk2MXNrUTRKUllqRjNUUUlDU3QxclhjVHBraTJ0Q3laR2JSYjRBWWwxM1N2eV9UZEUweWVDNGRPUWJPaVIzSlVtSUJNTHFEY2R6NExUUnA?oc=5",
-   "source": "Ритм Евразии",
-   "published": "2026-11-19T21:02:41+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Инфраструктура и стройка"
-   ],
-   "id": "dcbb25cb5108dd66",
-   "categories": [
-    "Инфраструктура и стройка"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Крупнейшая компания России переживает тяжелый кризис",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXYwd1VrUGxrUDA0TEZBWUdNbjdtWW14RWUtcmtQY25fOTJmOEpOUkw0Z25NSVdUeXgyRkw3NTByNzUtaHFCT3VQMHFvOFMzamZ1ejZSZkhNT0Jka0E5dThHdjJjdXRSSXRleFhud2kxUVZzb1pvbXhQdUh1MXBYdF9nRXF5N3daNlVWZXJLS1lNM0FCeURz?oc=5",
-   "source": "Холод",
-   "published": "2026-11-19T21:02:31+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "bad1eb08a0c0ff94",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": [
-    "Россия"
-   ]
-  },
-  {
-   "title": "Снижение затрат на документы даст МТК «Север – Юг» плюс $59,08 млрд торговли",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUlMxSWl1R2VTeWlTTEJiTkhGSThHNVZyeDktdTkxZnBMRHlyZVRhWGNvYU1lWVgwbUI4Q0x4ak1LeFM3TG5CTkJXSWEzM1RIWnZ0VUpVYlJlY3l2bUpVTTRxLTFLZWFyQ2NpU21qa2JLT1hDSTdENzdmaTNyUjAtSlhSVjVTUmhmb2JUT09aTEJOTF9SS2xlaEVYOW9jZVI0TXNUWkhwa2RyTjA3QXlWTWxhVGZfWXpLSFE?oc=5",
-   "source": "LOGIRUS",
-   "published": "2026-11-19T20:37:43+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Логистика и терминалы"
-   ],
-   "id": "b6a9a3d36b2c1cb8",
-   "categories": [
-    "Логистика и терминалы"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Предлагаемые изменения в Налоговый кодекс направлены на повышение справедливости налогообложения – депутат",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDdweXBkYlZkUldSX1VuZEt5R20wOVVSaHFMeGt6aTJ2aWV0RGZYMzdIeU5BZ1NDYnAwRHlwcXY4V2E3VFYwcXlzZEpXY3RlamlUUFE3QVZ5Q0piMlBIbXhvQS16MGNvQmtvZDRtZ1E5WEM1TWxCa3h2LWlZSXdZMUlxemNyWEltQ2NlZmY1bGktY2J1SDBZ?oc=5",
-   "source": "Национальный правовой Интернет-портал Республики Беларусь",
-   "published": "2026-11-19T20:33:28+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "3d4aa9019f2fe852",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Коммунальные тарифы добавили России около 0,8 пункта инфляции. Но окончательного расчёта ещё нет",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0ZkNFNFU01pWW5sbE9YS3Z1MW1sSVAyME5NMXRmVXlMcFBQaWo1ME81ZzM0cFUtamE4VzF6cWRjTEt2WnZlZFdfZ0JLcTFkMVlpSG9HdGVPUE1DWTA4aS10WmFJYmRpZjJ5bWc0UC15b0VQZUNaTm9qQmdsZ3VzZUxqV2hqeVNqeFdSTmJQOUNoQ1FZXzhpWjMtRk45R254VC05NjdpQWFqVWdIcGYxNFVUYThyQzZkMndKWkU2Nnl1WEFTczFXUVo1UEpCaTZVN21DNXJQbw?oc=5",
-   "source": "prospect.com.ru",
-   "published": "2026-11-19T20:14:38+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "2e8d8d1a04e0bc42",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": [
-    "Россия"
-   ]
-  },
-  {
-   "title": "АО «АК «ЖДЯ» и ОАО «РЖД» подписали соглашение о взаимодействии по управлению вагонным парком",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSG1ZZzN3ekpzT2EyVlhMejJqbGdrT2prSjNWODJsbW5yUlpzbEJuU0doZnlwVWhsSUZwMnJGZWNrMFU5RFljZVpDOWJ4Rmlva3JkLXBjZkVLV1p4R1hHU3UxOXd1OWNKSk8xa3YwaHZaYms2STQybGFpTDlPV3VaX0ZDNE1KRks3U29md0VWNl9oWi02WWZ3WkFMejdNOXo4RWI5SHd1QW1KMENyaUQzS1FXbkkwTjNrTDZEWmZPVQ?oc=5",
-   "source": "Aartyk.ru",
-   "published": "2026-11-19T20:03:15+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "also": [
-    "SakhaDay",
-    "Якутия.Инфо",
-    "Новости Якутии и Якутска | SakhaNews"
-   ],
-   "id": "261848f5d78fd3db",
-   "categories": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "regions": [
-    "Россия"
-   ]
-  },
-  {
-   "title": "Пенсию могут урезать из-за работы: украинцам объяснили, когда можно потерять часть выплат",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmVzdW8zaXkwY2tPdGRjMS1JbDMzMGVDLXhzSlJFNFJRS0lyVTdNd0J2amZtV24zVWRyV2cyellPZnpHbzhMMjNUR1dwSkM2TG5talpHemhwWmhaU1VGQ3N3TE95QmJfT1M2VXBTcklGaWZOSFA5WU9iblotcUNVY3pZX1NDeWxxeWQycmFwbDE1UU10Z050WWFBVVV5ZTJRNnFjQ1lhTG04djU1MVp3NjQ5SjJ5YmRqdTY2amo4d21nWllTU08tbW5hemQtZlFV0gHQAUFVX3lxTE1OZXN1bzNpeTBja090ZGMxLUlsMzMwZUMteHNKUkU0UlFLSXJVN013QnZqZm1XbjNVZHJXZzJ6WU9mekdvOEwyM1RHV3BKQzZMbm1qWkd6aHBaaFpTVUZDc3dMT3lCYl9PUzZVcFNySUZpZk5IUDlZT2JuWi1xQ1VjellfU0N5bHF5ZDJyYXBsMTVRTXRnTnRZYUFVVXllMlE2cWNDWWFMbTh2NTUxWnc2NDlKMnliZGp1NjZqajh3bWdaWVNTTy1tbmF6ZC1mUVU?oc=5",
-   "source": "Politeka",
-   "published": "2026-11-19T20:00:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "17056141c0f094d6",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "EU Awards €5.4bn for 135 Transport Projects",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWVBDeGtfSC1NZ2o1Z3pQaTg0S21CNFU0cUdZMTRRVUNVUVhGOUw3OVFuYS16RkJJQ2VPQl9mQlFxMWpZSVJvcmtYb3VPa1pTZDBEWWk3cTAwM2RqTjIwLVpmeG1IazlCbzR2MDdxOEd0OWVTY3ZYQ2hjNU1JVWtSTnVCZ3dyc0JXQjRfQ3d0dw?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-19T19:56:55+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "8c631a28b7c262ff",
-   "categories": [
-    "Транзит Китай — Европа"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Международный бизнес-форум «СКО — Провинция Хэнань»",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhbThaVm44M2M1ZDBPVFY5bThvaV8wdkZNY1JNUTJ0V18zOFRVWTJaOGRsYUdPWEVCcXVLaEhBMzBFbHJCSmppdGJkcFBkUjhMeUFYMG0yOElkUG9YZUsyYTZVUDV0NFItV25JNlJKQVR4TXZhd004?oc=5",
-   "source": "МТРК",
-   "published": "2026-11-19T17:58:37+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Логистика и терминалы"
-   ],
-   "id": "bb69e036c1733c82",
-   "categories": [
-    "Логистика и терминалы"
-   ],
-   "regions": []
-  },
-  {
-   "title": "В СКО создадут крупный центр хранения и распределения товаров",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5heW93UV92bEg2SFMxRDI3VTdBZ2ZtYTJOWldyWHJCRTdKRk5HRmxqQ3pVcW1FaXIxcS1la1pBTFJyWFJpOUttcTd1UWk2Njg1eXpnYkY1S1J0N0tBTHlidkgwZUhPTlJQVThFVHlSWnRvdjk0YXhBZHVn?oc=5",
-   "source": "МТРК",
-   "published": "2026-11-19T17:57:19+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Логистика и терминалы"
-   ],
-   "id": "0c463a137e8b32b3",
-   "categories": [
-    "Логистика и терминалы"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Мурманчане могут копить на пенсию в программе долгосрочных сбережений",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82Y3Q2QUd2ZXVZcER5VG9sOU9abEtUQUNwRVJmNV9wS0EwSlZCdVBSdlVRNE40S25oektlOVVKakExYW5TODlpVHhCT2Q5cGYxUVJnRHlrVUt4RXl6Uk9qYUpncV9ValJSdzNJ?oc=5",
-   "source": "Newsroom24",
-   "published": "2026-11-19T17:41:11+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "13fff30820bd5c28",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Облигации Трансконтейнер форум",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WdlFFLVVSNzdzU2doR2k2TExIUlVDNmpPOHJqSVlmbnNpTGdZWnNnZU5zUVV4YzgzdjdtS29kdFQ5MUt5cWpzSzBnZFhaeWxEcmow?oc=5",
-   "source": "Smart-Lab",
-   "published": "2026-11-19T17:40:44+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "6d493dba3fff01ac",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Поезд Stadler: проводник попросил пассажиров беречь новые вагоны",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vYVdDVmxZZTBsZ19ja3dfVU0zcHA3bUVTMk9Ja1o2X0dDeUdQVFFkeHl5bE9SNXFqbmIydzdHRVBVbTF6dVJ0OWZxamppQmZWMmx3YUJad00tZjRKQ2UyM1hOM3k4cC1kalYtWFpyRmR5T0paUE9SUUppdFpQOUE?oc=5",
-   "source": "airpress.kz",
-   "published": "2026-11-19T17:32:46+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "id": "178b071f9592d6e5",
-   "categories": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Брюссель вкладывается в логистику Центральной Азии / Я так вижу",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zVkZyTVBtZ1huQ0tIejNQQ1dYV1ZTb2xQTnBxX2FkeWlCUmM0cDFULXpJZzJUTmNZMUtGMHJGWEtSZDNYOVlFTFJNbkRyQUtiQl9oRjgyQ1BWZk5XeFlLSDBn?oc=5",
-   "source": "Независимая газета",
-   "published": "2026-11-19T17:16:51+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Инфраструктура и стройка"
-   ],
-   "id": "5917a569bcc1d5bb",
-   "categories": [
-    "Логистика и терминалы"
-   ],
-   "regions": [
-    "Центральная Азия"
-   ]
-  },
-  {
-   "title": "В провинции Донг Тхап организовано поэтапное производство дуриана для повышения добавленной стоимости продукции.",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdkJoVmpseGF2ay1zTmp4NUZTYzZjZ2Frdm5WSi1ZNFltYmVKYkRFdHRjX3k4VUpLQTFiR0o0MEdteWNaa19NZnRGTTV4Z2ozc3BwU3VNUWVTVnQ0Qm93aE5UQWIzeFQ4eXRwTmtucThvOVNPNnB5dXNRR1g4OF93ZURoeDV4dGltajJ4TnJfVlhwRHc0Q1NlS1FPNnh3QQ?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-11-19T17:10:52+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "f81bb585381c19dc",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Обсудили историческое значение Алматинской декларации",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1VKcGFKU2M2WVhxRmlKaWZWSkk0STJLSlJrN05CbzZ6RHVOejRhZlZZeWdnTzU4bnlXU3ZrdUhXczJTN0lKdlo0QU56X0tKR3RfbVJvcGtiRzAtWE5fUjh4Z1FjOFRhc0ktSzRfZFNQN2FzaUlvV2FJTjBxSTFIY1NGUU5JV1BzdDF5VkQtZXdNTTd6V1o5V2VGbWHSAZwBQVVfeXFMTzdVSnBhSlNjNllYcUZpSmlmVkpJNEkyS0pSazdOQm82ekR1Tno0YWZWWXlnZ081OG55V1N2a3VIV3MyUzdJSnZaNEFOel9LSkd0X21Sb3BrYkcwLVhOX1I4eGdRYzhUYXNJLUs0X2RTUDdhc2lJb1dhSU4wcUkxSGNTRlFOSVdQc3QxeVZELWV3TU03eldaOVdlRm1h?oc=5",
-   "source": "24.kz",
-   "published": "2026-11-19T17:10:22+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Логистика и терминалы"
-   ],
-   "id": "e61288ea007523e1",
-   "categories": [
-    "Логистика и терминалы"
-   ],
-   "regions": [
-    "Казахстан"
-   ],
-   "also": []
-  },
-  {
-   "title": "Мурманску грозит дефицит свежей рыбы из-за запрета на вывоз улова",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10WTdKV3NCblREN3lDNkFwMzJCYzA2ajBmZFRrZ3RqalVTOHgzU2FaY3Z4RzMydmNtLW53c2pRNTVZc3BmVU1uNUFJX1dKSlZ4Wi1iMlNLU3p0NEIxdkFSZHF4d1dNX3ZfaG1j?oc=5",
-   "source": "Newsroom24",
-   "published": "2026-11-19T17:07:39+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "14bc6ad0b35ad9fb",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
-   "title": "ЕБРР: Грузия не должна оставаться лишь транзитной территорией для грузов в рамках Среднего коридора",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWVYVG9sWGFpLXNMbjZJUW91RVI4dk9tcUdSQ2xSSUtyZEdqR2NkSmsyamV0bW5xSkJxTmlrM0t6WkUwTUoxRVV4RDhGZzRIcHNPWFRIeFVVUFhwaTFDZEp6UFRCdC1nUVFWcFRmbzNKV200eEY4ck9XbjdheUhLbDlCdnVmcTdnTVE1WFZLdzY4LW1LVGlqYUVGMlpiWXUxYjJMUXNKdllRQzdqRG1RbDZmbUItd2t5d0xFX3FR?oc=5",
-   "source": "BM.GE",
-   "published": "2026-11-19T16:58:57+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Средний коридор и ТМТМ"
-   ],
-   "id": "4a29e44b99a7fee6",
-   "categories": [
-    "Средний коридор и ТМТМ",
-    "Транзит Китай — Европа"
-   ],
-   "regions": [
-    "Каспий и Закавказье"
-   ],
-   "also": [
-    "Бизнес Грузия"
-   ]
-  },
-  {
-   "title": "В России могут вернуть скидку на перевозку контейнеров в полувагонах",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWV9TU1Jrc1BzWENacDBHQTVQZnh5dmttdEhsYjk1dkVmMTliWTFiRWdReHBDV29kdFJwMlY3aWdDZ2xWMzdnd1l6ZkxpMi01bzdBYnctZ21KOWFEVVNTeHNxcVQ1ZmdSUEhyeDBHa1pDanZLMUM5bWJ2TktTUGFrOFVqMm5LRTl1UWtCSUd3RzhwbF9xdVlPdVN2TQ?oc=5",
-   "source": "trans.ru",
-   "published": "2026-11-19T16:58:42+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "d0bf68039c77d7ff",
-   "categories": [
-    "Транзит Китай — Европа",
-    "Грузовые перевозки",
-    "Вагонный парк и подвижной состав"
-   ],
-   "regions": [
-    "Россия"
-   ]
-  },
-  {
-   "title": "Парламент Монголии отправил президента Хурэлсуха в отставку",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNjFYVG5McEdVUWQ4RmUyQ1JGZnhkbWliRHFrSXdJZkg0dmdFd001SEh0cHFNZ2FlQ2xYaW9fMEs3NFR1ZEJIRS1mV1hIYWNKZmtZMG9FLWlNNG1JNFpiWW1Ua25YYTJacllNekI0TzJaNmprdzQ2dEp4MEhZTDBPWVptaU8?oc=5",
-   "source": "airpress.kz",
-   "published": "2026-11-19T16:58:19+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Инфраструктура и стройка"
-   ],
-   "id": "ab84279350d97f0a",
-   "categories": [
-    "Инфраструктура и стройка"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Ukraine-Russia war latest: Third Ukrainian strike in four days halts rail traffic on Crimea bridge",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10ZUUtN3F0eDZhb2hQY05KaE1FN2ZsQlc1bUttTGpkY3BVMVdHVllIYmw3NmZqT1FIVmJPQ1BlR0lPTXFEOC1zOWNlckx1cjlNcTVtOGdDUlFsem5qNGZnTC1ydHdQYlFqYjJyeldmM1lvODJhZXJsd2Vtbw?oc=5",
-   "source": "Yahoo News UK",
-   "published": "2026-11-19T16:56:37+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "8773b34b6cb496b6",
-   "categories": [
-    "Транзит Китай — Европа"
-   ],
-   "regions": [
-    "Россия"
-   ]
-  },
-  {
-   "title": "В Ливнах обновили тарифы на голубятни и площадки для выгула собак",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa3RCYlR6XzJtM2lXM3lYaWFEb3FkeURMS0xYX3JZU2tRaGZRNXZUQmpDVTBUNDVLYTZBbjllVmtsdmZxaTlUZjFHYW5YeHBZX2Q1R1FTMHlDVHZ5ZngzSGdqOE9Na21SaEJpMndRMlhicUVoc1ZmQ2JnNVNFUm5kM1hsNnAySzRCUTRaaEVPY0dKOVo4aWNOWUtkMHJZNVRTdkxWcnZ4X1dqb0dwTzdOOQ?oc=5",
-   "source": "prospect.com.ru",
-   "published": "2026-11-19T16:43:44+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "e579121212fb1815",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Погрузка РЖД в 2026 году немного снизится до около 1,1 млрд тонн; тарифный грузооборот вырастет выше 1,1%",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3ZqNFhRZV9wMld4LUtfVmVEQUkyRjdncng1VV9uckN2NnJMaVYxVURqLXpVTHgzS0xyZmh5eVJka21UNFdtbkpuSnlTcjUxM1lVZFVmNnZxanlfZ2VuUThzNDZGUjhmMTZ0ZFNlNk1nNUhpN01TRHBBTFRwLU15RVA0Smdxdkg5dTZwNXFibzVhZ0M5bkRBWXNYWU9Uc1dhdm1fWmVrNndILTY5LXFwZG94V3NvemtB?oc=5",
-   "source": "Vgudok",
-   "published": "2026-11-19T16:18:48+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "5846f4221c904db1",
-   "categories": [
-    "Грузовые перевозки",
-    "Тарифы и регулирование"
-   ],
-   "regions": [
-    "Россия"
-   ]
-  },
-  {
-   "title": "В Центральной Азии готовятся к созданию единого рынка электроэнергии",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT3FiU1dBZFlhckpIOThyUG5NM0JST2pQdWs2V3QwUDZSSmNYTlZvSVVUeGFhaVAzbGhMcml3Yl9ZQy10RHpyS3htVEFiRjg3cjBtYzdVNFVIOE9xSnRDY1dCeDJvQmh0cEpwUS1TcXZyaXdZUlR6anFnODRPcjNCclJvdEZFNEtaWXA0T3JNSG11NUJSQjFnMnROOVFhcmt3aWpaZVctZXZCWEl1dVlpZUlCV2JkbnB1Qm1taXB3?oc=5",
-   "source": "Ритм Евразии",
-   "published": "2026-11-19T16:13:04+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Инфраструктура и стройка"
-   ],
-   "id": "de76246fa068512a",
-   "categories": [
-    "Инфраструктура и стройка"
-   ],
-   "regions": [
-    "Центральная Азия"
-   ]
-  },
-  {
-   "title": "ФНС напомнила мурманским ИП о снижении налога по патенту на взносы",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GRXMzc0NQTGNJYzdpcjljbzJQTjZyYjBIcVBydV9vUUpucWd3RzlMaWFXSjRXeUNnUG9weDl1TEpoTHZybnd3MVNDRkVVMGNCS0RyRW1jMHdnbFFvMTJUNFhRdWFrTlh5OXdn?oc=5",
-   "source": "Newsroom24",
-   "published": "2026-11-19T16:11:11+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "25ced2298e76ffd1",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Freight train departure",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0Y2pteE5SOWV4eGRHSXRUQVR3R294YzU1SjV6V1ZVWUtHeU5Vd083TlFtWUhLQlVwcEVqS0k3MWVyc293dFRsWVVjWjdrdWMzYVhKa1QtRTMzSmotVzh0b09n?oc=5",
-   "source": "Global Times",
-   "published": "2026-11-19T16:05:00+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "140e2f2039e4d668",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
-   "title": "В России создадут ценовые индексы контейнерных перевозок между Китаем и Россией",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSS1IUGZEMTBXREtCajhiR2JhZktyV2hXWGhpUl8wRXMxbjF2aktJcmt2VFY4NE1JQUlHYTltVndUX0dCb0JPS1N4d2doYnBOSVRycVVZQmJvcGxHUjRISkRLajNuU3piX1JLSFZTRmlQaHNrTDNWZWgzLTVsTjZ2ZXhQMERwMFh1ME1tdU1sUDVtTHY2dUstNV90VUIwRjZ5Z1M0LXJDSEtFeEtndnpuWHlXMVBEQjBRUlluUlktcjFhU2ZEWE10Um1R?oc=5",
-   "source": "TKS.RU",
-   "published": "2026-11-19T16:01:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "f66177d34929ceac",
-   "categories": [
-    "Транзит Китай — Европа"
-   ],
-   "regions": [
-    "Китай",
-    "Россия"
-   ]
-  },
-  {
-   "title": "AIIB considers 1 GW wind power project in Kazakhstan's Zhambyl (Exclusive)",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ueFV4ZFB6NWlEbjlyZ3ZXUWxfRnZtV2o4Wm1hNVhSeDdyYUJMZDZmYUdkSS1fRGRWVmsxSjdJbEM5T3M1WjlUMWNOcDhaWnhPaERLTVdvYmlhZzJaajY0?oc=5",
-   "source": "Trend News Agency",
-   "published": "2026-11-19T16:00:00+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "84a1331c1e7a06a5",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": [
-    "Казахстан"
-   ]
-  },
-  {
-   "title": "Грузы всё чаще идут через Казахстан: один из маршрутов показал рост на 64%",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmdrRHU0RW1kWFctckhabnNtMGNuQk94WENLZjZSeDRac0ZWLW1namdjd2Jxc25WZ1lKdlhObHVWWU5TLUsya1hTY29fNmVPSW40MXlVZm0xNkNQVFkxTTQ2OXdudFk4a3ZUbGxUZGtsVkZDTW1rNGdVMXM0X05PZ3FuOGZBOUpQcU5OZjRnam1jS0dvZzczdHk2QUFtcWxyX0MyNk5NMUdFMHZtWlp2SEVQZ1A0TWNK0gG4AUFVX3lxTE5uZ2tEdTRFbWRYVy1ySFpuc20wY25CT3hYQ0tmNlJ4NFpzRlYtbWdqZ2N3YnFzblZnWUp2WE5sdVZZTlMtSzJrWFNjb182ZU9JbjQxeVVmbTE2Q1BUWTFNNDY5d250WThrdlRsbFRka2xWRkNNbWs0Z1UxczRfTk9ncW44ZkE5SlBxTk5mNGdqbWNLR29nNzN0eTZBQW1xbHJfQzI2Tk0xR0Uwdm1aWnZIRVBnUDRNY0o?oc=5",
-   "source": "BAQ.KZ",
-   "published": "2026-11-19T15:44:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "f7953173f51c979d",
-   "categories": [
-    "Транзит Китай — Европа"
-   ],
-   "regions": [
-    "Казахстан"
-   ]
-  },
-  {
-   "title": "В Ашхабаде ОАО «НЭСК» и корпорация «Туркменэнерго» подписали соглашение",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNenE2Qml5VDhLOURnRFUxVU9pZFppaTJPUGhyblF0cnhYNE9IQ1BhLUFsZ2IyU01EVFdySkNtVWVPQXp5dUd3bXNFMEswcUIzby1vbWlkQnpHZmhEb1d6R0dtYUhmbkZ5MWtPQlVVUV92ZDJaak1Cc1oyUjJ3N1NZMUU1d0I5UjNTZFJpQmk1bHp0czZfekl1VFF2TDZRcEVLendlaGZRVGRXSnA0M1ZrOVR1Q0laRW45aElGYw?oc=5",
-   "source": "open.kg",
-   "published": "2026-11-19T15:42:39+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Логистика и терминалы"
-   ],
-   "id": "d41f1e27a47ed58c",
-   "categories": [
-    "Логистика и терминалы"
-   ],
-   "regions": [
-    "Центральная Азия"
-   ]
-  },
-  {
-   "title": "Jupiter Wagons expects sharp margin recovery in FY28",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVldQS3BWTlNPaFRZT1JfNWh1VGxRR3FrUUJfUDRubGNnb3FVYTZ2blJXbFNCcGw3N2ROaEFGUEdKNUoweHJJanJsYnVKVzJFdUdWWFJ4MTNuZXdMQlppeng1V0lmbWVZTlgxQVZpc1B1UUlfc3l3UGVSSEtmblhMaEhUcmZSVGQtbkRKR0x1N3dVSzRBc1BmX1VpQi1qMU9Gb3pnRjJ6RkZXVEc3TWc?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-19T15:37:15+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "id": "70385cee4d6df6a1",
-   "categories": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "regions": []
-  },
-  {
-   "title": "РЖД в октябре нарастила погрузку в Мурманской области на 12%",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kMmctR2hVazdMSlplcmVsUThzQVNMc09ZLTJsOFFadVJQdFlhRHIxR3lmb3VjVVN6X0doczBFNC1tNHFMLS02SUdCYUM2cWd3QmNnblNpRkdOWjNSWHlkOEVHRWZYSjJqY3FJ?oc=5",
-   "source": "Newsroom24",
-   "published": "2026-11-19T15:28:19+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "681774c7d9159cb7",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": [
-    "Россия"
-   ]
-  },
-  {
-   "title": "«Какое-то предательство»: нижегородцы – о повышении стоимости проезда в автобусах",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWZJel9EcU1Ob3YxaWVmeC1VNi1mZzZES044ZDlWTHNCcklsZ1JpeUxRNVRza3lfWWxaRlVJNldaRGh6cGVOMzkxbmprM2NycHFYdGNPWlBDWElXWV9zcWRzV1RRc1VpZnZSRkg0dFdILUsxR0RXNExlM01BMzNrX0tJN1dsRFI5dnhLTVM2Y1JDeFJmSVdER0w1UzRsRDJfN1AwbjRmRFZzdw?oc=5",
-   "source": "Новости Нижнего Новгорода сегодня — В городе N",
-   "published": "2026-11-19T15:04:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "a85816c2c0c833b7",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Управление по железнодорожной реформе повышает цены на железнодорожные билеты на 6,6% с декабря — как у CFR, так и у частных операторов",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWJfWU1DYWJwbmxhcThzV2NvQVp5S2dCOE01eU1PQ1drN21udWhCcGdRNC16eUFVMDlESU4tanRnN2l1Y3BfOE52NGJScjZUaE9kcEFMczVPQW1QTXpOUGxHajR6Zy1ORFRlRzY0WjlSTGpwc1owNkdiSWY5dklmU3hXN3Nva0NNWFU1YjZ3?oc=5",
-   "source": "Informat.ro",
-   "published": "2026-11-19T15:01:23+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "fee52868a9906193",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Повышение ключевой ставки не исключено – ЦБ РФ",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMXZMU3k2V1JYZlF3MGlsZ1JBOG5FeXlYa29XekVqaTloR0FCamhRaUdfNTZJZmdVR3FZeE9XWGk4ejVJamdfVWJ3OWdpWVFhWmpWazY1UGxzeTFBRmlFWjY4QnM2YjhlbU1QSGw1QmZCT0tqVmtiRzVnVzI0Q0pCeGpmb27SAUpBVV95cUxPZ0xHM3A2SkVlWV9makFVVUNVR2V5RFhFcmJiSm1CVjQzMGhtOVBObW1OYmtMM2kyZ1N3N3BOZ2hFWkF0ZEJKM3R0dw?oc=5",
-   "source": "Вестник Кавказа",
-   "published": "2026-11-19T15:00:02+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "cae9beaff695fd29",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Качество дорог и транзитный потенциал: Олжас Бектенов ознакомился с ходом реконструкции автодороги «Ақтөбе – Қарабұтақ – Ұлғайсын»",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBNFloZGRpazdiM0FOTC1fa29qU2hFYW4yem1ERHU2RGFqNndoSTNuZmtWTTNacWNLZjczdWZxallfZURPVzdKLXdaNkZLOWRWMEZPZF9GSjV4Ni1ld2ZtaTlCSXRKOGFia0tCMnM3cFl6dm5kS1E?oc=5",
-   "source": "GOV.KZ",
-   "published": "2026-11-19T14:54:24+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Логистика и терминалы"
-   ],
-   "id": "595f85c2f514da15",
-   "categories": [
-    "Транзит Китай — Европа",
-    "Инфраструктура и стройка"
-   ],
-   "regions": [],
-   "also": []
-  },
-  {
-   "title": "В Бишкеке открылся новый склад вакцин",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YWGM3QjBuMWdoanFFNGE4QzU5Z0RSYXFKYTV6cGppUmV3WWxzamZQRGl5T3VidVNFaW5vT21QblJHTFlvUVk0YUM3YTVFTzJwMVlEUWVpZmtYbGxKcEM2RGQxSUxjTmxzSzVRRExTb3d4dm05YnBtRA?oc=5",
-   "source": "АЗИЯ ТВ",
-   "published": "2026-11-19T14:51:23+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Логистика и терминалы"
-   ],
-   "id": "20f3c382a600ec80",
-   "categories": [
-    "Логистика и терминалы"
-   ],
-   "regions": []
-  },
-  {
-   "title": "РЖД прогнозируют снижение погрузки менее чем на 1% за год",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUJCV0QxSnljQ2pUbnlWUVUydUM5VElpN0FlMjFZRUIxQ3c4a3plcVZKR0IzU1k3anpkS0FNYkxGRldPRUVpSkh0NTJ5WGRZbm1iMS1kLXZLSXplLWpQUW9mcGd2dk1VcTRnU2YwVGc3SGxSZWJmRVk2MVRmaTRHdlNjdDIxUl9oTW03VWRqeWhmSEVPelhYRU9aZ2FqNVZzUWdscUkwbXFVSElTOXdZaUo5RXQ?oc=5",
-   "source": "TKS.RU",
-   "published": "2026-11-19T14:50:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "2b65e514818226ce",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": [
-    "Россия"
-   ]
-  },
-  {
-   "title": "Госдума одобрила повышение МРОТ с 2027 года для жителей Мурманской области",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBScG43VENJNUJ4bGc5WngxeXBHVExtWFp6ZXIzdy1ISFNMLXZQcGRsNUhHUkcxQnc4ME94QXNYUzVoZDQ3M0h2WnZtby1HYlBNbG1rV2d3cXBOcWQ4WmU0SUk2eG5lS04wWDhZ?oc=5",
-   "source": "Newsroom24",
-   "published": "2026-11-19T14:38:59+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "c2b1a6be9b44d2d1",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Сергей Шишкарев обсудил с властями Сахалина развитие порта Корсаков",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2F5YVpObDJMRzVzWEJoTXN2UUt3Tno0QkJNWVY2eVM4emdJcDFDZmZLQlVDVGMtRnJ5S1FDenRvU3lRT2Fhalh5aUNsQXBlZlpoZzZWYnpzeV9qUmtYcTFMbHhMNmZ5RTRmM3ctV2diZ3pNemtZRFNLYmdqSjFtOWt5VnE3dGNwdXpCMmc2MzZaU1hSbzdIX2cyLWFMM3dpQjVUWUZuS2lJVlZQQWw3ZW93?oc=5",
-   "source": "InfraNews",
-   "published": "2026-11-19T14:24:06+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "4854d4f3c8334b75",
-   "categories": [
-    "Порты и Каспий"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Контейнерные перевозки в Казахстане выросли на 8%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4LUtHYnVkdFhVcVBZRHJ5WE5Va04wTnRnV1NOX0pTUlNTeDAydkQzTUNjRjBvcXlCV2xHMk50VnVlenA3UlBIMGpQX0lIUk4zSDlWTjFB?oc=5",
-   "source": "check-point.kz",
-   "published": "2026-11-19T14:23:17+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "ad96e4dc7cadc6a7",
-   "categories": [
-    "Транзит Китай — Европа",
-    "Грузовые перевозки"
-   ],
-   "regions": [
-    "Казахстан"
-   ]
-  },
-  {
-   "title": "China’s vehicle export trains hit 10,000 trip milestone amid surging overseas demand",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12TDRNMzJmZnBZa3VZMWJyTWd1Z1lHamJzaGo3bUhraHlHbUNGUEwwbEd1dTQ5bDNsWG5PNkpvelc2NnhpYkhTZkNza3hVMmFHOXVzSHlxN1RuZGY2NkFINVdR?oc=5",
-   "source": "Global Times",
-   "published": "2026-11-19T14:22:00+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "69fe41fdb5fdbadf",
-   "categories": [
-    "Транзит Китай — Европа"
-   ],
-   "regions": [
-    "Китай"
-   ]
-  },
-  {
-   "title": "Цены решат судьбу кредитов: Банк России допускает и снижение, и повышение ключевой ставки",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TQUJGRDBBbnIyRk5ERVVtX3VVOTY2dkdiRnppcGUwUGc3VnBXd1NIenQxVEpDQ1NjYWczVEZMcVNEQ21TbjZOZE5NSlpBRzQ2MExNVllybWVKR0tWMmczNUc5WmNnY0t6NkpQbks4SGF5dWs?oc=5",
-   "source": "Правда.Ру",
-   "published": "2026-11-19T14:19:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "42e4f9c1a030dbd1",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": [
-    "Россия"
-   ]
-  },
-  {
-   "title": "Глава Минтранса Турции заявил о потенциале расширения сотрудничества с Узбекистаном в рамках Среднего коридора",
-   "url": "https://news.google.com/rss/articles/CBMikwdBVV95cUxObUd6V001cmlXZjFxOE0zcjBGa2FSVllxRzNScFF3Umx6aWFJNHE5SGUxX3N2ZDg2bnprc3FUZ1F4aHZXN1hmMXF4TWpxTzAtYUo2M01HVlREN3FNcnJqaURkb3F2dUFla0xaZ255b3RRQUlGZzB4bkg4aThDbUVNeGUtRk5JZF81MkVrVHBrYUI3U1VDbFIzQ2trYW03UDA4M2M5QWxyWnplZjJHTnRFbDlWVjJndko3aS1aWmVfcmpGYmViN2hCY3VGUkc1Rk1SYjQ2QXotM3M3UXpYVEZSbUxTUDdRTlJvbzJtNGdBY0dCYnl6Q19GRUhfVmpFdkNYSDlEdkZtVnFOWGIzNkFBeU8zdmRMTnZEWkw4YmQ1ZGtRZUgtTVdjNDM2ZER6YW53em43YmtWdm5pRk84SktXOURXRUYtUGNTS25yNnJYWkVDVE1US1FzbVlGeVFFQ09BWmZIV2ExZVRldjhqU3VhLXJ2b044VkhqQ3AxR2NPd0o3OVpadVZKS2pvc21HaVNfeGZRWGJQOEt1YmlIeXhJQl8yem9udUdtNS1zeFpfLW8xSENBdDRDMnBYTklDS21jUXRHem1XUUx5N21vZ3A1RVVPMkpQeUdtcm1ndGtIMDR1WjcyR3A3OFU3SUlxTzZlbENyc3Z4b2xFYVJneEFxWVVudnJKNlVCVE1UX2ktRW1nNkV3azZfOEpJdTdQTm9SZFo3b2MySXZYYkMxczVhZ1VHMGJuZkdyeWhtcElyQ0VKWFNxaF9yMlQtQndNLUhpa0w0amFycko2eTh5dHhIWXh3cTNHX3BpOTZCN3hiZXVtdF9RUlBfT0kyWW40R1A4a0xGWW5pQmphVHQtanZLSWRNc0FtSm5yRm1ZLWc2MVpBRGJWaDM2QW1mLVFiQloyRHVSbWR2TXN2SnY2ZXBVTUxQbDJiZ094dlFjYzZ1UzEzNFNTZ2JmalZBMzJYNW4wZjJPMFFWM1FPRnB1MGxsTlRXWS1KQmFmeDdPMkFpYWlldTFqeEZLT2VfSzBtR0tKWVl0Tlh5OXFjY3RwWFZ1dEh6OEt0OFUxZVJPaGhpM1dhZDRJRDlpM2pvOU50ejJiZlMyV3pkNFlSZjhlRUVMZlVxSW5Fci1pLXkyMTd4Q0xMNURuQ3h0Smgzc25KV3ZpVENibWhWeDlkMk9TOVpJRFBTaV95MFBZYWF2Y2t5RG95UGc?oc=5",
-   "source": "Anadolu Ajansı",
-   "published": "2026-11-19T14:12:58+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Инфраструктура и стройка"
-   ],
-   "id": "6bcf305ce26d65fc",
-   "categories": [
-    "Средний коридор и ТМТМ"
-   ],
-   "regions": [
-    "Центральная Азия",
-    "Каспий и Закавказье"
-   ]
-  },
-  {
-   "title": "Проект моста Джалинда — Мохэ: первый этап развития инфраструктуры завершат в 2027 году",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGVOMHdaRFdHaDVNbzB5TXR2Nlp3OEZybTU4QnFZd2pPVnZPMllITm5aUVdheHpXMTNxQ05odGl3WHdkeVFCcUtrdk9scmtVOE9GSzBOVVJQWFU4Qk5fNHBHYzRNaG9OTkthUXVUQU1jZXNzdTV0TXd2dWloVmI5V0s5ejFYcFJnQ3dXS1VXdk9ZNjdhTjVVQ283WXNoYXVpZzlrdG5HRHpLWVprNDlQOFFuRklodkMyM21Cby1oY2JZZEt3QUxR?oc=5",
-   "source": "InfraNews",
-   "published": "2026-11-19T14:04:58+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "729411a29a16c7b4",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Жителям Рязанской области грозит подорожание билетов на пригородные поезда",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMjlzYTFoT3VQZEl5cEVEMXg2US1tUlVkVXNqc2s3Y0JoXzY3RTVMaDJPQVhNN1gyc3hBMHVkblctZDh4MVFDdTAycW51cUpBYWtfNkU4aFFSZjdCSWY2UGpoT3czdjR6Q1QzaFV6RjBZa3VJZWRWZGxOalNwREdVOFhFX05OZ3JrNXJFYlNhT0lQRm00N1ZlRm1yUkt5TEQxeDEtNnpwcUZZMEVGSFl1ZzJqRGU1eUNfTUE?oc=5",
-   "source": "Рязань Онлайн - RZNonline.ru",
-   "published": "2026-11-19T14:01:33+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "6ff5fb32de078012",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Согласно стресс-тесту ЦБ, повышение цены на газ на 10% может привести к инфляции в 0,6%",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96ZFRJWHV2eVJ4UVZpMndCeTE1R0R0NEVudG5VYTNSRkFyUzZpWjV1bzhPeC1ZaUxQczh2YnhuSlladnVTZGJGLWZCN01DNUh1b0HSAVdBVV95cUxOUERYLThodW9uaUtWTERoVW45aHhyeWpudEZpNGozdTFjS2NtdXdYV0NCdFZvLXhDYXJhQnZpS0N2dlRxMHA2WGlVdDVDb19LN1B0Z3dWblk?oc=5",
-   "source": "Armenpress",
-   "published": "2026-11-19T14:01:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Тарифы и регулирование"
-   ],
-   "id": "1b3c4a37a0d10a38",
-   "categories": [
-    "Тарифы и регулирование"
-   ],
-   "regions": [],
-   "also": []
-  },
-  {
-   "title": "Налоговая потребовала признать банкротом хлебозавод в Мурманске",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yVWZYNGNuLXNvazdGOHFUWm5WMlpKMmdxWHBBMmpzU0F1Q05zODV2dVpwcjRJUkJKd0xZczY3c0RLYjJsSkg0VWZZT1pPQVdFNTJ5UXNneEU3eGF3d3BJOXQzYThpcC1NZUUw?oc=5",
-   "source": "Newsroom24",
-   "published": "2026-11-19T13:58:29+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "7f48fcfee826bc43",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
-   "title": "INTERVIEW - Bulgaria more exposed than Romania to Black Sea shipping risks",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTW5rRUpZNFAyRDlJZnlwQzBVcE9hRFBzaGZDSnVYREhNWkJEZkstQmR5ZFZkRUNsalBXVkRRTUtOZnZzaEhHM1hPb2VIR0RWNXR0RTBXdU5mb3ZNNEtPNVNlZHlTYXViRlBBdGVKNEVBM0czdERCaWc3cThOd2dabzZYaVJmUHVraFFtZDNCdnhycFd1VTdGQXBiekJzdDA5T1JKajVzTko?oc=5",
-   "source": "SeeNews",
-   "published": "2026-11-19T13:56:09+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "f0d970187efdab39",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
   }
  ],
  "sources": [
@@ -56025,7 +56037,7 @@
    "name": "Google News: \"Средний коридор\" OR ТМТМ OR \"Транскаспийский маршрут\"",
    "kind": "google",
    "ok": true,
-   "count": 47,
+   "count": 41,
    "error": "",
    "seconds": 0.4
   },
@@ -56043,13 +56055,13 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Google News: Достык OR Алтынколь OR Хоргос железная дорога",
    "kind": "google",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": "",
    "seconds": 0.3
   },
@@ -56057,7 +56069,7 @@
    "name": "Google News: China Europe rail freight",
    "kind": "google",
    "ok": true,
-   "count": 25,
+   "count": 28,
    "error": "",
    "seconds": 0.3
   },
@@ -56065,15 +56077,15 @@
    "name": "Google News: Eurasian rail container transit",
    "kind": "google",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Google News: КТЖ грузоперевозки OR \"Қазақстан темір жолы\"",
    "kind": "google",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": "",
    "seconds": 0.3
   },
@@ -56083,21 +56095,21 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "name": "Google News: железнодорожные перевозки грузов СНГ",
    "kind": "google",
    "ok": true,
-   "count": 15,
+   "count": 13,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "name": "Google News: Kazakhstan railway freight",
    "kind": "google",
    "ok": true,
-   "count": 24,
+   "count": 27,
    "error": "",
    "seconds": 0.3
   },
@@ -56105,31 +56117,31 @@
    "name": "Google News: Казтемиртранс OR КТЖ вагоны",
    "kind": "google",
    "ok": true,
-   "count": 40,
+   "count": 39,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "name": "Google News: полувагоны OR \"вагонный парк\" OR вагоностроение",
    "kind": "google",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Google News: операторы подвижного состава ставки",
    "kind": "google",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B+%D0%BF%D0%BE%D0%B4%D0%B2%D0%B8%D0%B6%D0%BD%D0%BE%D0%",
-   "seconds": 0.5
+   "ok": true,
+   "count": 5,
+   "error": "",
+   "seconds": 0.3
   },
   {
    "name": "Google News: rolling stock wagons Kazakhstan OR Uzbekistan OR Russia",
    "kind": "google",
    "ok": true,
-   "count": 4,
+   "count": 6,
    "error": "",
    "seconds": 0.2
   },
@@ -56155,10 +56167,18 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Google News: железнодорожные тарифы индексация",
+   "kind": "google",
+   "ok": true,
+   "count": 51,
+   "error": "",
+   "seconds": 0.6
+  },
+  {
+   "name": "Google News: строительство железной дороги Казахстан OR Узбекистан OR Кыргызстан",
    "kind": "google",
    "ok": true,
    "count": 50,
@@ -56166,18 +56186,10 @@
    "seconds": 0.4
   },
   {
-   "name": "Google News: строительство железной дороги Казахстан OR Узбекистан OR Кыргызстан",
-   "kind": "google",
-   "ok": true,
-   "count": 46,
-   "error": "",
-   "seconds": 0.4
-  },
-  {
    "name": "Google News: вторые пути OR \"новая железная дорога\" Центральная Азия",
    "kind": "google",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": "",
    "seconds": 0.4
   },
@@ -56185,7 +56197,7 @@
    "name": "Google News: логистика Центральная Азия",
    "kind": "google",
    "ok": true,
-   "count": 41,
+   "count": 42,
    "error": "",
    "seconds": 0.4
   },
@@ -56193,33 +56205,33 @@
    "name": "Google News: транспортно-логистический центр OR терминал Казахстан",
    "kind": "google",
    "ok": true,
-   "count": 49,
+   "count": 46,
    "error": "",
    "seconds": 0.4
   },
   {
    "name": "RailFreight.com",
    "kind": "rss",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.railfreight.com/feed/",
-   "seconds": 0.1
+   "ok": true,
+   "count": 10,
+   "error": "",
+   "seconds": 0.5
   },
   {
    "name": "Гудок",
    "kind": "rss",
    "ok": false,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='gudok.ru', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='gudok.ru', port=443) at 0x704c2c96daf0>, 'Con",
-   "seconds": 300.7
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='gudok.ru', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='gudok.ru', port=443) at 0x77b083cbf410>, 'Con",
+   "seconds": 300.6
   },
   {
    "name": "РЖД-Партнёр",
    "kind": "rss",
    "ok": false,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.rzd-partner.ru', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rzd-partner.ru', port=443) at 0",
-   "seconds": 25.4
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.rzd-partner.ru', port=443): Read timed out.",
+   "seconds": 27.3
   },
   {
    "name": "PortNews",
@@ -56227,7 +56239,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://portnews.ru/rss/",
-   "seconds": 2.3
+   "seconds": 1.0
   },
   {
    "name": "Kursiv",
@@ -56235,7 +56247,7 @@
    "ok": true,
    "count": 100,
    "error": "",
-   "seconds": 3.3
+   "seconds": 2.7
   }
  ]
 }
