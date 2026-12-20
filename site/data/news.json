@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T20:14:29+00:00",
- "new_this_run": 37,
+ "generated_at": "2026-12-20T23:45:28+00:00",
+ "new_this_run": 29,
  "title": "КТТ Rail-News",
  "topics": [
   "Средний коридор и ТМТМ",
@@ -24,6 +24,79 @@
  "repo": "zhanatbekturov7-source/rail-news",
  "items": [
   {
+   "title": "Президент подписал закон о ратификации Конвенции ООН против киберпреступности",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uQWZYdWF5ak8wbkxiQU0yYzRscmF1R2pRZHlwdkkxQ2NFb1RWZndSMWF3QjhaNHFMSWJCc0hORmZyR1hndl9sSVE3UVLSAVJBVV95cUxOV3Nld2NvMUY0S2tFTzVmMVhSRzl2amdwZWFzQVJVb0Y5SmhRTkNldmFqRXQySXZidnFCRmtsU1JSdEpFU2pBRk1CSlRTSmVrS0xB?oc=5",
+   "source": "Служба центральных коммуникаций",
+   "published": "2026-12-20T21:36:48+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Логистика и терминалы"
+   ],
+   "id": "d1ad993ec14c3544",
+   "categories": [
+    "Логистика и терминалы"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Kazakhstan's cargo transport rises 0.6% in Jan-Nov 2026",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBneW9hUU51Nmx1OVUyNG1EWTU3S2ZzN0M2RzhhZkN1eE9pTXo4Q0tja3pZUzlUVzhJOV9tZ1hzc3I2TVh2MG5qZThiTVJneGlWcHpyOEg4UWJueTlxVEJJ?oc=5",
+   "source": "Trend News Agency",
+   "published": "2026-12-20T20:18:18+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "d0a722595c7c4f55",
+   "categories": [
+    "Грузовые перевозки"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
+   "title": "Молдавию интегрируют в маршруты доставки грузов из Азии в Европу в обход России",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSk1UUDZRWkJNY0RhZ3VSSUxzb056ckhoQnR3ZnFfWm9WMHM5T3dfTzVVcHBleHpxaWVHXzFKckU2QkJrekN0dDdXR2NkNnRlWUlSdktBdTNnamdYNzJFLV9PNjZPdXE4aVUwNFg0ckJHajhzMHQ5NWxZWHpJWmpUUWZCeHBTTEV6aExUVUxFVlNFT2R3X2V1eXFVTHBfbjl1MFN2c1JqVXpHcTJqZE15ejI0LXA3U1ZCbnJR?oc=5",
+   "source": "Свободный взгляд",
+   "published": "2026-12-20T20:16:32+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Средний коридор и ТМТМ"
+   ],
+   "id": "d2c4b5d8160fec23",
+   "categories": [
+    "Средний коридор и ТМТМ"
+   ],
+   "regions": [
+    "Россия",
+    "Европа"
+   ]
+  },
+  {
+   "title": "Ермаганбет Булекпаев назначен Заместителем Премьер-Министра – Министром промышленности и строительства РК",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43Z0VORmo0YlE4NVNWZm1xSjlnZjJiTVA1d2c3dmItY25tVjZ0RC01UDE3dUZQX2d2czlJNlRmak50SkFoaURuMGRzTUrSAVJBVV95cUxQTjB1cVhqaV8zX1JUcE9mN0FXVGRBYTdZQ01EdVZJSXZqZlhtOGFDOThIQnAtTFpvSEFodWNLaHU1bzk2R0YtZWdpTFVCRjB6TUhR?oc=5",
+   "source": "Служба центральных коммуникаций",
+   "published": "2026-12-20T18:43:12+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Логистика и терминалы"
+   ],
+   "id": "61c04068854f8790",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": []
+  },
+  {
    "title": "Серик Байтуганов назначен заместителем Председателя КНБ РК – начальником Службы экономической безопасности",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1laDU4aEdIWHVZNmg3eC16LXVSQ2J3el84c1JyTzlzOTZOZnUySS1UZGxjUnNsc01IWVdwOUhkMDN1Y3F4enBVSExCV0zSAVJBVV95cUxOTldTTEh6X0dhZXNsbUJDc0xhUVZqSzdUbkpldU45b29OLWhLMi1oRDV4dmlHTHNYZnRURm5lX3RuNW1wSEJqaldFWmNPNVh6YkNB?oc=5",
    "source": "Служба центральных коммуникаций",
@@ -37,6 +110,23 @@
    "id": "d40f31d70ccd7d6a",
    "categories": [
     "Логистика и терминалы"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Шесть человек погибли в авариях на железнодорожных путях СКФО в 2026 году",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdUdKYWk1OFBxWVZXQzFGRTloemtzVHdGQzV6OEN1bzM0LUU3Rm1BZTNMb1R5NGNxVHBrWENDcDAyUENVbGJmdU5PNEpib3BKVjl3RzcwbmVKNnNqSFoxZExnWDNMTGQ3cmJJOWN3b29TcFd0OFNmTGJVc0hkSldiWEt3TjUwNHliSVRsbHBmMGxuVUg2U2NWY3AzWDY4T1NwT0t0VmhQaTdXc2wwV2lMNlM1RjdWZ1JPZXV0Q3NQd25yOHpQS0tNWTFjNFBvYm1CV1E?oc=5",
+   "source": "Победа 26",
+   "published": "2026-12-20T17:10:00+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "cbfdd45ecb5a10c5",
+   "categories": [
+    "Грузовые перевозки"
    ],
    "regions": []
   },
@@ -1650,6 +1740,25 @@
    ]
   },
   {
+   "title": "Что полиция ответила на жалобы о ночной стройке ЛРТ в Астане",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkd4dlJQWDIwLTR2OHVXM01CdnZRalpxX2lNWnRHdFlqTnl4NUNfT251VGF5Tjhjb19JWHM3WWlPRW5vLWFISFpBTHZZaW5nbzVKWmhBZHl6NzhaV2JwX3F3cGh0cm8xME5rRk9Hd1Q3ZmRGdjAtOG84bG16alpmLUR5eF9RRE9ZZkdfak82M0xjeFJzLTBzNE1FN2tlT0paVzdTa2lMcjNCMDFzZ2Uw?oc=5",
+   "source": "KZ24.NEWS",
+   "published": "2026-12-19T06:14:32+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Инфраструктура и стройка"
+   ],
+   "id": "f44d682d17ac7d2e",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
+  },
+  {
    "title": "Токаев на G20 представил экономические приоритеты Казахстана",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEJMbWM5NkdETEc0aTRTeGhEellWUVNWVVlEdXlScnBIZzVnWkhXMGpFa1dON3l5eU9jRkRCQUlDdnFRLTVJXy02b1dYbzk4aFdwcDhPd29UcDRhZ19wa3lNWkNGb1BqQ0pLbHZLck0tcUVsdWl0VjlCQ0prMjFQQVc5dklteGtoLWNuTVJ2Qms?oc=5",
    "source": "DKNews.kz",
@@ -2720,23 +2829,6 @@
    ]
   },
   {
-   "title": "Your career at Alstom starts here",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94d0Q0anA4akx0V2g0UHF1TEU2cktDQjRrU3JQSVVEckJpdDVNSFAzM2RITkxtSXF1YmlpSFpHZ1ZyYTRQ?oc=5",
-   "source": "Alstom",
-   "published": "2026-12-18T16:35:00+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "4850d64e8ba8d682",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": []
-  },
-  {
    "title": "Токаев подписал закон об упрощении грузоперевозок с Туркменистаном",
    "url": "https://kz.kursiv.media/2026-12-18/lng-tokayev-turkmenistan-transportation-law/?utm_source=rss&utm_medium=rss&utm_campaign=lng-tokayev-turkmenistan-transportation-law",
    "source": "Kursiv",
@@ -2895,6 +2987,23 @@
    "id": "8bb81180e906de7b",
    "categories": [
     "Средний коридор и ТМТМ"
+   ],
+   "regions": []
+  },
+  {
+   "title": "Your career at Alstom starts here",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE94d0Q0anA4akx0V2g0UHF1TEU2cktDQjRrU3JQSVVEckJpdDVNSFAzM2RITkxtSXF1YmlpSFpHZ1ZyYTRQ?oc=5",
+   "source": "Alstom",
+   "published": "2026-12-18T14:48:00+00:00",
+   "summary": "",
+   "lang": "en",
+   "via": "Google News",
+   "q_topics": [
+    "Грузовые перевозки"
+   ],
+   "id": "4850d64e8ba8d682",
+   "categories": [
+    "Грузовые перевозки"
    ],
    "regions": []
   },
@@ -3820,6 +3929,25 @@
     "Тарифы и регулирование"
    ],
    "regions": []
+  },
+  {
+   "title": "Строительный рынок ВКО вырос на 12,6%: в Казахстане за год ввели более 17 млн квадратных метров жилья",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5KWWZIbDVSRFRnanpVMGNtWlNOME5RVXpmWVNNRjVGMHZEYkJRVUVGWUtLeXlNOFJzeVh5ZVpRMXo?oc=5",
+   "source": "SOZmedia",
+   "published": "2026-12-18T12:30:00+00:00",
+   "summary": "",
+   "lang": "ru",
+   "via": "Google News",
+   "q_topics": [
+    "Инфраструктура и стройка"
+   ],
+   "id": "58b719991f88ecec",
+   "categories": [
+    "Инфраструктура и стройка"
+   ],
+   "regions": [
+    "Казахстан"
+   ]
   },
   {
    "title": "Более 9 тыс. водителей прошли инструктаж по безопасности на ж/д путях",
@@ -55895,131 +56023,6 @@
    "regions": [
     "Китай"
    ]
-  },
-  {
-   "title": "Перед открытием фестиваля сома в Донг Тхап посетителям привлекает сом весом более 10 кг.",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0tTdDdqM1ItMzRsS2hKQ2hXbHBOa29sOWhycmRXTGx6dFVmdWcxUHR6bG1uUkZPWmhRbHdILVhlWWxyUFNpazZ1ajBwVW03RVdodVFTaGJMb3AtQXZqZkVMSEpLTUZtZ2tBMGZPRTdUZ3ZsSzBaWkJ4WVJSMmdkNWNCNWxjTXFrTWV6TUtKYXowYnNGaUZvalBB?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-03T12:34:18+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Инфраструктура и стройка"
-   ],
-   "id": "69ddf3acc4196a89",
-   "categories": [
-    "Инфраструктура и стройка"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Eleven EU States Call for Successor to EU-Rail",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRGdlT0k0X1JqTjBRXzY5MGRfY0Zqb0pPQWlUeXJ6Q2I1ZTdiemdtZjRndE5QaVhqeFRRc0NwdGVmT1JwZG1YTm1aTkoxWGJwaEVBczB3cHNNMnV3Rkhxa084T0lMd0pFNklVTHBPMVNRNU1uWnMzUTBac1d4U2pITEpZQkItYnc?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-12-03T12:20:34+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Транзит Китай — Европа"
-   ],
-   "id": "1a4ee15050ca0c22",
-   "categories": [
-    "Транзит Китай — Европа"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Wood Mackenzie:Доля мегапроектов в добыче углеводородов на Каспии вырастет с половины до двух третей",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdVJMRjU0SEplSGZyZG5JVldnVkg0WmwyeEppQXFCZVEyUllMZnZJX0taTlBfOGp2dENXalBUdWhlNWlUQndVUFFocTlkbzQtZHdDYkE3LTNram1lWkJxZkZnalBrZTAtMVhvZXFmUUZ0bGgtNms0bG40aGtVTC1iZDExeWdDNmc3MEtiaU1Ua2VsQklYMHo0WDNNdXVRbXhzemhNaU5PeEVtX3lueGRNZklNX051dEV5SXo3MGxHMTZpb213a0E?oc=5",
-   "source": "Media.az",
-   "published": "2026-12-03T12:20:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Логистика и терминалы"
-   ],
-   "id": "1aae1fcd42e70a3b",
-   "categories": [
-    "Порты и Каспий"
-   ],
-   "regions": [
-    "Каспий и Закавказье"
-   ]
-  },
-  {
-   "title": "Стало известно о задержании ещё одного топ-менеджера КТЖ",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVRGUV90am53YnZ3OVFaUFVsSk5MOHJRWF83WGRvNmlwNzFIc24xYnBCTUVHMzI5RGtsMlZUUzdERjF1RUdBYXA3N1lKZm5qdWRWVHExNTd3V1ZQbXpJWWt1X0NWUkhpRHI0Yy1vYVNYUmlIQ0xzWXdBS3Y0YmpHWUJMbnlMYWQ3bW91UUJyVE5YRXBYSWtXQnhBYXF4cEFN?oc=5",
-   "source": "Ulysmedia.kz",
-   "published": "2026-12-03T12:17:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Грузовые перевозки"
-   ],
-   "id": "9a1ec5f4e08f8636",
-   "categories": [
-    "Грузовые перевозки"
-   ],
-   "regions": [
-    "Казахстан"
-   ]
-  },
-  {
-   "title": "В отношении ещё одного топ-менеджера КТЖ начали расследование",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObGtyMVZWUlI1MWgxXzlBNTR5X2ZIQ3g1TGxRLXdTSFFOZERHNmJMU19zdWVCUUlFM1ZEc1JmVWw5MWxzeGlIRGlFWlZWNE4xU2lGdVFVTk5ma0t5bkRCRkdvZTh4WGx3VU1ieEFSVThoR251NjJKYW5OMERUUi1FZEdkcmd3Y0dDN1dYbF9QOUl4T0h3ekp4b28tbmo?oc=5",
-   "source": "Ulysmedia.kz",
-   "published": "2026-12-03T12:17:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "id": "54a1f8d37ffb5818",
-   "categories": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "regions": [
-    "Казахстан"
-   ]
-  },
-  {
-   "title": "Бакинский НПЗ и SOCAR STAR обеспечивают значительные объемы производства авиационного керосина",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ2NzU3lPd0s1UUxJd210RTdBWXhnRlhvTVA1MllQN2thZVhEakhYM3pCdk9MRER3Z0JEdGEwV0ZCOFY0aGVWZU9ySWhvbDJyNDhfSUJUT3VQeGRqRmxzal9mdlBoSDVpMEEtRXdqS0tnS1dLOFN0UXQ1bk5wWXRreXBlUmpWaVZENGl2dWFCbGYyNFc0dlY4Q1lMbC10emRxelAtUTF3cGdfNm5sR1VyVTdIb3RxMVk1SnJ3TA?oc=5",
-   "source": "Media.az",
-   "published": "2026-12-03T12:15:00+00:00",
-   "summary": "",
-   "lang": "ru",
-   "via": "Google News",
-   "q_topics": [
-    "Логистика и терминалы"
-   ],
-   "id": "a14dfaba20769ef9",
-   "categories": [
-    "Логистика и терминалы"
-   ],
-   "regions": []
-  },
-  {
-   "title": "Latest urban rail transport procurements: Luxemburg, Boston, Almaty, Saratov, Oslo, Sofia",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcHBJSGxPSVRRMm1VeTRNRHhvclRjb1MwcFJjUERBZGsxTFRFcjNQRDFFRmFEVGlkV1ZocXdVT1JsT3NTbF9pVGxDWGoyWWRCWHF3QnVSbHlnY2xtdVlVRjRLcHAtUDNlOVJVRFh2T3FFd0dPMEVFN3ItbXJ5c3F3U0gwMmpkeTJsRGotOERVTFo1aFVVdE1rZGJwUFlBbE9SRHpPcGNlOGZFMVY0X05YVGlOYm5mMlJnOUROMGRJLXp0VlZLUW9Uem9kTQ?oc=5",
-   "source": "rollingstock",
-   "published": "2026-12-03T12:12:04+00:00",
-   "summary": "",
-   "lang": "en",
-   "via": "Google News",
-   "q_topics": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "id": "f1c66daa8b2cc47d",
-   "categories": [
-    "Вагонный парк и подвижной состав"
-   ],
-   "regions": []
   }
  ],
  "sources": [
@@ -56027,15 +56030,15 @@
    "name": "Google News: \"Средний коридор\" OR ТМТМ OR \"Транскаспийский маршрут\"",
    "kind": "google",
    "ok": true,
-   "count": 45,
+   "count": 47,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "name": "Google News: \"Middle Corridor\" rail OR \"Trans-Caspian\"",
    "kind": "google",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": "",
    "seconds": 0.3
   },
@@ -56045,7 +56048,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Google News: Достык OR Алтынколь OR Хоргос железная дорога",
@@ -56053,15 +56056,15 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Google News: China Europe rail freight",
    "kind": "google",
    "ok": true,
-   "count": 28,
+   "count": 25,
    "error": "",
-   "seconds": 0.3
+   "seconds": 4.4
   },
   {
    "name": "Google News: Eurasian rail container transit",
@@ -56069,15 +56072,15 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "seconds": 0.2
+   "seconds": 4.4
   },
   {
    "name": "Google News: КТЖ грузоперевозки OR \"Қазақстан темір жолы\"",
    "kind": "google",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Google News: РЖД погрузка OR грузооборот",
@@ -56085,21 +56088,21 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Google News: железнодорожные перевозки грузов СНГ",
    "kind": "google",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "name": "Google News: Kazakhstan railway freight",
    "kind": "google",
    "ok": true,
-   "count": 32,
+   "count": 29,
    "error": "",
    "seconds": 0.3
   },
@@ -56115,7 +56118,7 @@
    "name": "Google News: полувагоны OR \"вагонный парк\" OR вагоностроение",
    "kind": "google",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": "",
    "seconds": 0.2
   },
@@ -56149,7 +56152,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Google News: ж/д тарифы OR ставки полувагонов",
@@ -56187,7 +56190,7 @@
    "name": "Google News: логистика Центральная Азия",
    "kind": "google",
    "ok": true,
-   "count": 36,
+   "count": 34,
    "error": "",
    "seconds": 0.4
   },
@@ -56197,7 +56200,7 @@
    "ok": true,
    "count": 55,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "name": "RailFreight.com",
@@ -56205,15 +56208,15 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "seconds": 0.9
+   "seconds": 0.5
   },
   {
    "name": "Гудок",
    "kind": "rss",
    "ok": false,
    "count": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='gudok.ru', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='gudok.ru', port=443) at 0x7f3a567633b0>, 'Con",
-   "seconds": 300.6
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='gudok.ru', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='gudok.ru', port=443) at 0x7fe417d86780>, 'Con",
+   "seconds": 300.4
   },
   {
    "name": "РЖД-Партнёр",
@@ -56221,7 +56224,7 @@
    "ok": false,
    "count": 0,
    "error": "ConnectionError: HTTPSConnectionPool(host='www.rzd-partner.ru', port=443): Read timed out.",
-   "seconds": 27.5
+   "seconds": 27.3
   },
   {
    "name": "PortNews",
@@ -56229,7 +56232,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://portnews.ru/rss/",
-   "seconds": 1.4
+   "seconds": 1.0
   },
   {
    "name": "Kursiv",
@@ -56237,7 +56240,7 @@
    "ok": true,
    "count": 100,
    "error": "",
-   "seconds": 2.5
+   "seconds": 2.9
   }
  ]
 }
